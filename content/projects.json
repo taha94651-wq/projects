@@ -2404,8 +2404,8 @@
       ],
       "tools": [],
       "summary": {
-        "en": "Ground-floor office fit-out in Al Nafel, Riyadh for BEOND, the premium leisure airline. Works are under way: site hoarding in the brand identity, blockwork partitions, ceiling MEP supports, and the floor slab, reinforcement mesh, a night concrete pour, screed and power-trowel finish.",
-        "ar": "تشطيب مكتب في الدور الأرضي بحي النفل في الرياض لشركة بيوند للطيران الفاخر. الأعمال جارية: سور الموقع بهوية العلامة، وحوائط البلوك، وحوامل وتمديدات الكهروميكانيك في السقف، وأعمال الأرضية من شبك التسليح والصبة الليلية واللياسة والتسوية بالهليكوبتر."
+        "en": "Ground-floor office fit-out in Al Nafel, Riyadh for BEOND, the premium leisure airline. Works are under way: site hoarding in the brand identity, blockwork partitions, ceiling MEP supports, and the floor slab, reinforcement mesh, a night concrete pour, screed and power-trowel finish, followed by gypsum ceilings with curved coves, wall preparation and floor finishing.",
+        "ar": "تشطيب مكتب في الدور الأرضي بحي النفل في الرياض لشركة بيوند للطيران الفاخر. الأعمال جارية: سور الموقع بهوية العلامة، وحوائط البلوك، وحوامل وتمديدات الكهروميكانيك في السقف، وأعمال الأرضية من شبك التسليح والصبة الليلية واللياسة والتسوية بالهليكوبتر، وبعدها أسقف الجبس بالكرانيش المنحنية وتجهيز الحوائط وتشطيب الأرضيات."
       },
       "scope": [
         {
@@ -2557,6 +2557,21 @@
           "section": {
             "en": "",
             "ar": ""
+          }
+        },
+        {
+          "type": "video",
+          "src": "assets/videos/beond-gypsum-floor.mp4",
+          "youtube": "",
+          "poster": "assets/images/beond-office/gypsum-floor-poster.jpg",
+          "size": "half",
+          "caption": {
+            "en": "Gypsum ceilings with curved coves, walls prepared for paint and floor finishing around the floor boxes",
+            "ar": "أسقف جبس بكرانيش منحنية، وحوائط جاهزة للدهان، وتشطيب الأرضية حول علب الأرضية"
+          },
+          "section": {
+            "en": "Gypsum ceilings & finishes",
+            "ar": "أسقف الجبس والتشطيبات"
           }
         }
       ],
