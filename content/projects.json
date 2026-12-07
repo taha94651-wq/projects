@@ -1,6 +1,244 @@
 {
   "projects": [
     {
+      "id": "link-kafd-office",
+      "title": {
+        "en": "Link Group Office — KAFD",
+        "ar": "مكتب شركة لينك — كافد"
+      },
+      "disciplines": [
+        "design"
+      ],
+      "type": "offices",
+      "result": "",
+      "status": "concept",
+      "client": {
+        "en": "Link Group",
+        "ar": "مجموعة لينك"
+      },
+      "designer": {
+        "en": "",
+        "ar": ""
+      },
+      "company": {
+        "en": "VIVID Design",
+        "ar": "فيفيد ديزاين"
+      },
+      "location": {
+        "en": "King Abdullah Financial District (KAFD), Riyadh",
+        "ar": "مركز الملك عبدالله المالي (كافد)، الرياض"
+      },
+      "year": "2026",
+      "duration": {
+        "en": "",
+        "ar": ""
+      },
+      "area": "",
+      "role": {
+        "en": "Design coordination across the design team and submission to KAFD in line with its fit-out requirements",
+        "ar": "التنسيق بين أطراف فريق التصميم، وتسليم التصميم لإدارة كافد طبقًا لاشتراطاتها"
+      },
+      "phases": [],
+      "customPhases": [
+        {
+          "en": "Design brief & team coordination",
+          "ar": "استلام المتطلبات وتنسيق فريق التصميم"
+        },
+        {
+          "en": "Concept & 3D review",
+          "ar": "مراجعة الفكرة والـ 3D"
+        },
+        {
+          "en": "KAFD fit-out guidelines check",
+          "ar": "مطابقة اشتراطات كافد للتشطيب"
+        },
+        {
+          "en": "DD2 submission to KAFD",
+          "ar": "تسليم DD2 لإدارة كافد"
+        },
+        {
+          "en": "Closing KAFD review comments",
+          "ar": "إغلاق ملاحظات مراجعة كافد"
+        },
+        {
+          "en": "DD3 final drawings",
+          "ar": "الرسومات النهائية DD3"
+        }
+      ],
+      "tools": [],
+      "summary": {
+        "en": "Office design for Link Group on a triangular floor plate in the King Abdullah Financial District. The design reflects Link's identity through a balance of industrial openness and warm materiality: dark walnut finishes, neutral textures and the brand's purple create a calm, professional workplace that supports collaboration, focus and natural interaction. The plan brings together a CEO office, a meeting room, private offices, open workstations, phone booths, two sitting areas, a coffee bar and a circular seating island around a planter at the heart of the floor. My role was coordinating the design team and taking the package through KAFD's review: the DD2 submission, closing KAFD's comments, and issuing the final DD3 drawings.",
+        "ar": "تصميم مكتب لمجموعة لينك على دور بمسقط مثلث في مركز الملك عبدالله المالي (كافد). يعكس التصميم هوية لينك من خلال توازن بين الانفتاح الصناعي ودفء الخامات: تشطيبات خشب الجوز الغامق، وملامس محايدة، ولون الهوية البنفسجي، في بيئة عمل هادئة ومهنية تدعم التعاون والتركيز والتواصل. يجمع المسقط مكتب المدير التنفيذي، وقاعة اجتماعات، ومكاتب خاصة، ومحطات عمل مفتوحة، وكبائن هاتف، وجلستين، وكوفي بار، وجلسة دائرية حول نبتة في قلب الدور. دوري كان تنسيق فريق التصميم وتمرير التصميم في مراجعة كافد: تسليم DD2، وإغلاق ملاحظات كافد، وإصدار الرسومات النهائية DD3."
+      },
+      "scope": [
+        {
+          "en": "Coordination between architecture, interiors, 3D and MEP inputs",
+          "ar": "التنسيق بين المعماري والداخلي والـ 3D والكهروميكانيك"
+        },
+        {
+          "en": "Space planning: CEO office, meeting room, offices, open workstations",
+          "ar": "توزيع الفراغات: مكتب المدير، والاجتماعات، والمكاتب، ومحطات العمل"
+        },
+        {
+          "en": "KAFD fit-out guidelines compliance",
+          "ar": "مطابقة اشتراطات كافد للتشطيب"
+        },
+        {
+          "en": "DD2 submission and comment close-out",
+          "ar": "تسليم DD2 وإغلاق الملاحظات"
+        },
+        {
+          "en": "DD3 final architectural drawings",
+          "ar": "الرسومات المعمارية النهائية DD3"
+        }
+      ],
+      "cover": "assets/images/link-kafd/reception-planter.jpg",
+      "coverVideo": "",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/link-kafd/reception-planter.jpg",
+          "youtube": "",
+          "size": "half",
+          "caption": {
+            "en": "Circular seating around a planter at the heart of the floor",
+            "ar": "جلسة دائرية حول نبتة في قلب الدور"
+          },
+          "section": {
+            "en": "Design",
+            "ar": "التصميم"
+          },
+          "poster": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/images/link-kafd/entrance.jpg",
+          "youtube": "",
+          "size": "half",
+          "caption": {
+            "en": "Branded walnut entrance door",
+            "ar": "باب المدخل من خشب الجوز بهوية لينك"
+          },
+          "section": {
+            "en": "",
+            "ar": ""
+          },
+          "poster": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/images/link-kafd/workstations.jpg",
+          "youtube": "",
+          "size": "half",
+          "caption": {
+            "en": "Open workstations under a timber-slat ceiling, glass offices beyond",
+            "ar": "محطات العمل المفتوحة تحت سقف شرائح خشب، والمكاتب الزجاجية خلفها"
+          },
+          "section": {
+            "en": "",
+            "ar": ""
+          },
+          "poster": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/images/link-kafd/private-offices.jpg",
+          "youtube": "",
+          "size": "half",
+          "caption": {
+            "en": "Glass-fronted private offices with walnut display shelving",
+            "ar": "مكاتب خاصة بواجهات زجاج ورفوف عرض من الجوز"
+          },
+          "section": {
+            "en": "",
+            "ar": ""
+          },
+          "poster": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/images/link-kafd/phone-booth-lounge.jpg",
+          "youtube": "",
+          "size": "half",
+          "caption": {
+            "en": "Phone booth, lounge and workstations",
+            "ar": "كابينة الهاتف والجلسة ومحطات العمل"
+          },
+          "section": {
+            "en": "",
+            "ar": ""
+          },
+          "poster": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/images/link-kafd/coffee-bar.jpg",
+          "youtube": "",
+          "size": "half",
+          "caption": {
+            "en": "Coffee bar and waiting sofa",
+            "ar": "الكوفي بار وكنبة الانتظار"
+          },
+          "section": {
+            "en": "",
+            "ar": ""
+          },
+          "poster": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/images/link-kafd/kafd-comment-facade.jpg",
+          "youtube": "",
+          "size": "half",
+          "caption": {
+            "en": "KAFD review at DD2: fixed furniture against the façade is not allowed — the phone booth was moved and the layout revised",
+            "ar": "ملاحظة كافد في DD2: ممنوع تثبيت أثاث على الواجهة الزجاجية — اتنقلت كابينة الهاتف واتعدّل التوزيع"
+          },
+          "section": {
+            "en": "KAFD review — DD2 to DD3",
+            "ar": "مراجعة كافد — من DD2 إلى DD3"
+          },
+          "poster": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/images/link-kafd/dd2-plan-kafd-comments.jpg",
+          "youtube": "",
+          "size": "half",
+          "caption": {
+            "en": "DD2 general arrangement with KAFD comments",
+            "ar": "مسقط DD2 بملاحظات كافد"
+          },
+          "section": {
+            "en": "",
+            "ar": ""
+          },
+          "poster": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/images/link-kafd/dd3-final-plan.jpg",
+          "youtube": "",
+          "size": "wide",
+          "caption": {
+            "en": "DD3 final general arrangement plan",
+            "ar": "المسقط النهائي DD3"
+          },
+          "section": {
+            "en": "",
+            "ar": ""
+          },
+          "poster": ""
+        }
+      ],
+      "noStagger": true,
+      "related": "",
+      "relatedLabel": {
+        "en": "",
+        "ar": ""
+      }
+    },
+    {
       "id": "dar-wa-emaar-sales-office",
       "title": {
         "en": "Prefab Sales Office",
