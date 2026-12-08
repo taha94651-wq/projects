@@ -2573,6 +2573,21 @@
             "en": "Gypsum ceilings & finishes",
             "ar": "أسقف الجبس والتشطيبات"
           }
+        },
+        {
+          "type": "video",
+          "src": "assets/videos/beond-ceiling-curve.mp4",
+          "youtube": "",
+          "poster": "assets/images/beond-office/ceiling-curve-poster.jpg",
+          "size": "half",
+          "caption": {
+            "en": "Curved ceiling detail C010, from drawing to site: setting out the curve by trial, marking it, then cutting and finishing",
+            "ar": "تفصيلة السقف المنحني C010 من الرسم للموقع: ضبط المنحنى بالتجربة، وتعليمه، وبعدها القص والتشطيب"
+          },
+          "section": {
+            "en": "",
+            "ar": ""
+          }
         }
       ],
       "related": "",
