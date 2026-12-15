@@ -13,7 +13,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="images/vivid-logo.png">
 <script>document.documentElement.dir='rtl'</script>
-<meta name="claude:search" content="ملف اعتماد عينات خامات الأعمال الخشبية لمكتب مخازن العناية بتصميم VIVID. لوحات خامات لكل ريندر عليها أرقام وخطوط من كل خامة لكارت عينتها (العينة والكتالوج)، مع حالة اعتماد كل خامة وأكواد الاعتماد والتوقيعات. يشبه Material Submittal أو Sample Board.">
+<meta name="claude:search" content="ملف اعتماد عينات خامات الأعمال الخشبية لمكتب مخازن العناية بتصميم VIVID. لوحات خامات لكل تصميم عليها أرقام وخطوط من كل خامة لكارت عينتها (العينة والكتالوج)، مع حالة اعتماد كل خامة وأكواد الاعتماد والتوقيعات. يشبه Material Submittal أو Sample Board.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Barlow:wght@500;600;700&display=swap">
 <style>
@@ -116,10 +116,10 @@ h2.sec .en{font-size:12px;color:var(--g);font-weight:600}
 </style>
 <section id="boards">
  <h2 class="sec">لوحات الخامات <span class="en">Material Boards</span></h2>
- <p class="lead">تحمل كل خامة في الريندر رقمًا يربطها ببطاقة عينتها، وتعرض البطاقة صورة العينة وكودها، وصورة الكتالوج واسم المورد. اضغط على أي صورة لتكبيرها.</p>
+ <p class="lead">تحمل كل خامة في التصميم رقمًا يربطها ببطاقة عينتها، وتعرض البطاقة صورة العينة وكودها، وصورة الكتالوج واسم المورد. اضغط على أي صورة لتكبيرها.</p>
  <nav class="chips" id="bc" aria-label="اللوحات"></nav>
  <div id="bl"></div>
- <p class="note">ألوان البطاقات تقريبية مأخوذة من الريندر، والاعتماد على العينة الفعلية.</p>
+ <p class="note">ألوان البطاقات تقريبية مأخوذة من التصميم، والاعتماد على العينة الفعلية.</p>
 </section>
 
 <style>
@@ -182,10 +182,10 @@ const BOARDS=[
    {c:'M-03',n:'أسود — ضلف الخزائن',smp:'B811',col:'#221e1b',x:110,y:210},
    {c:'M-04',n:'رمادي — البانل الجانبي',smp:'G5013',col:'#786e6b',x:308,y:210}]},
  {id:'b2',item:'JS-01',t:'تكسية حوائط الاستقبال — قشرة خشب',
-  full:{src:'img/b2.webp',w:1045,h:740,cap:'ريندر الاستقبال'},
+  full:{src:'img/b2.webp',w:1045,h:740,cap:'تصميم الاستقبال'},
   mats:[{c:'M-05',n:'بني غامق — قشرة خشب الحوائط',smp:'VEN1',col:'#392518',x:250,y:330}]},
  {id:'b3',item:'JS-13',t:'وحدة عرض المنتجات',
-  full:{src:'img/b3.png',w:522,h:607,cap:'ريندر وحدة العرض'},
+  full:{src:'img/b3.png',w:522,h:607,cap:'تصميم وحدة العرض'},
   zoom:{src:'img/b3-zoom.png',w:437,h:347,cap:'تفصيلة البوديومات'},
   mats:[
    {c:'M-06',n:'أبيض — خلفية الحائط',smp:'W202',col:'#ab9b8c',x:95,y:345},
@@ -193,69 +193,69 @@ const BOARDS=[
    {c:'M-08',n:'أصفر — قاعدة الوحدة',smp:'Y812',col:'#aa7c00',x:300,y:500},
    {c:'M-18',n:'لايت بوكس — سطح البوديوم',txt:'أكريليك أبيض مضيء',col:'#f7f7f5',x:300,y:255,on:'z'}]},
  {id:'b4',item:'JS-10',t:'طاولة الاجتماعات',
-  full:{src:'img/b4.webp',w:695,h:475,cap:'ريندر غرفة الاجتماعات'},
+  full:{src:'img/b4.webp',w:695,h:475,cap:'تصميم غرفة الاجتماعات'},
   mats:[{c:'M-09',n:'أبيض — سطح الطاولة',smp:'W202',col:'#e4dfdb',x:250,y:115}]},
  {id:'b5',item:'JS-14',t:'بانل نهاية الورك ستيشن — قسم التسويق',
-  full:{src:'img/b5.png',w:647,h:541,cap:'ريندر قسم التسويق'},
+  full:{src:'img/b5.png',w:647,h:541,cap:'تصميم قسم التسويق'},
   zoom:{src:'img/b5-detail.png',w:201,h:207,cap:'منظور الورك ستيشن'},
   mats:[
    {c:'M-10',n:'رمادي — البانل الأمامي والأدراج',smp:'G5013',col:'#69605a',x:320,y:300,also:[{x:155,y:155,on:'z'},{x:60,y:148,on:'z'}]},
    {c:'M-11',n:'أصفر — الجوانب',smp:'Y812',col:'#c49e0e',x:520,y:330,also:[{x:186,y:140,on:'z'}]},
    {c:'M-27',n:'أبيض — سطح المكتب وسطح الأدراج',smp:'W202',col:'#c0c0c0',x:60,y:95,on:'z',also:[{x:70,y:113,on:'z'}]}]},
  {id:'b6',item:'JS-15',t:'بوكسات الحائط',
-  full:{src:'img/b6.webp',w:971,h:517,cap:'ريندر حائط البوكسات'},
+  full:{src:'img/b6.webp',w:971,h:517,cap:'تصميم حائط البوكسات'},
   mats:[
    {c:'M-12',n:'أبيض — إطارات البوكسات',smp:'W202',col:'#d9d2d2',x:153,y:195},
    {c:'M-13',n:'أصفر — خلفية البوكسات',smp:'Y812',col:'#b98704',x:760,y:190}]},
  {id:'b7',item:'JS-16',t:'كاونتر الجلسة والرف الحائطي',
-  full:{src:'img/b7.webp',w:992,h:752,cap:'ريندر الجلسة'},
+  full:{src:'img/b7.webp',w:992,h:752,cap:'تصميم الجلسة'},
   mats:[
    {c:'M-14',n:'بني — قشرة الحائط والرف',smp:'VEN1',col:'#4b382c',x:560,y:285},
    {c:'M-15',n:'أصفر — واجهة الكاونتر',smp:'Y812',col:'#996f04',x:250,y:700}]},
  {id:'b8',item:'JS-08',t:'خزائن البانتري',
-  full:{src:'img/b8.png',w:827,h:571,cap:'ريندر البانتري'},
+  full:{src:'img/b8.png',w:827,h:571,cap:'تصميم البانتري'},
   mats:[
    {c:'M-16',n:'بيج — الضلف العلوية',smp:'BG9027',col:'#c9bbae',x:470,y:120},
    {c:'M-17',n:'بني — قشرة الجانب',smp:'VEN1',col:'#89705e',x:740,y:100}]},
  {id:'b9',item:'JS-17',t:'المكتب مع امتداد الاجتماعات',
-  full:{src:'img/b9.png',w:536,h:417,cap:'ريندر المكتب'},
+  full:{src:'img/b9.png',w:536,h:417,cap:'تصميم المكتب'},
   mats:[
    {c:'M-19',n:'أبيض — سطح المكتب',smp:'W202',col:'#e9e4e3',x:190,y:205},
    {c:'M-20',n:'أصفر — جوانب المكتب',smp:'Y812',col:'#906800',x:460,y:280}]},
  {id:'b10',item:'JS-18',t:'مكاتب الموظفين والأدراج المتحركة',
-  full:{src:'img/b10.webp',w:1240,h:666,cap:'ريندر مكاتب الموظفين'},
+  full:{src:'img/b10.webp',w:1240,h:666,cap:'تصميم مكاتب الموظفين'},
   mats:[
    {c:'M-21',n:'أبيض — سطح المكتب',smp:'W202',col:'#ebe7e5',x:600,y:200},
    {c:'M-22',n:'أصفر — شريط الأدراج',smp:'Y812',col:'#714e06',x:560,y:424},
    {c:'M-24',n:'رمادي — الأدراج المتحركة بالكامل',smp:'G5013',col:'#655b58',x:710,y:525,also:[{x:636,y:455,on:'f'}]}]},
  {id:'b11',item:'JS-19',t:'مكتبة غرفة الاجتماعات',
-  full:{src:'img/b11.png',w:710,h:561,cap:'ريندر غرفة الاجتماعات'},
+  full:{src:'img/b11.png',w:710,h:561,cap:'تصميم غرفة الاجتماعات'},
   zoom:{src:'img/b11-detail.png',w:237,h:447,cap:'منظور المكتبة'},
   mats:[
    {c:'M-25',n:'أصفر — حروف الرفوف',smp:'Y812',col:'#b58800',x:630,y:306,also:[{x:140,y:263,on:'z'}]},
    {c:'M-26',n:'رمادي — جسم المكتبة وبانل الشاشة',smp:'G5013',col:'#766d67',x:340,y:350,also:[{x:95,y:130,on:'z'}]},
    {c:'M-31',n:'أبيض — الضلف السفلية',smp:'W202',col:'#e2e2e2',x:45,y:350,on:'z'}]},
  {id:'b12',item:'JS-09',t:'دولاب المخزن',
-  full:{src:'img/b12.png',w:480,h:357,cap:'ريندر دولاب المخزن'},
+  full:{src:'img/b12.png',w:480,h:357,cap:'تصميم دولاب المخزن'},
   mats:[
    {c:'M-29',n:'أصفر — حروف الرفوف',smp:'Y812',col:'#dbb034',x:330,y:229},
    {c:'M-30',n:'رمادي — الجسم والضلف',smp:'G5013',col:'#575757',x:200,y:270}]},
  {id:'b13',item:'JS-09',t:'خزانة المكتب',
-  full:{src:'img/b13.png',w:221,h:387,cap:'ريندر خزانة المكتب'},
+  full:{src:'img/b13.png',w:221,h:387,cap:'تصميم خزانة المكتب'},
   mats:[
    {c:'M-32',n:'أسود — داخل الخزانة المفتوح',smp:'B811',col:'#1c1510',x:120,y:110},
    {c:'M-33',n:'أصفر — حروف الرفوف',smp:'Y812',col:'#debd43',x:120,y:143},
    {c:'M-34',n:'أبيض — الضلف',smp:'W202',col:'#dbdbdb',x:55,y:300}]},
  {id:'b14',item:'JS-20',t:'الطاولة الجانبية',
-  full:{src:'img/b14.png',w:270,h:297,cap:'ريندر الطاولة الجانبية'},
+  full:{src:'img/b14.png',w:270,h:297,cap:'تصميم الطاولة الجانبية'},
   mats:[{c:'M-35',n:'أبيض — جسم الطاولة',smp:'W202',col:'#e6e6e6',x:110,y:170}]},
  {id:'b15',item:'JS-21',t:'طاولة الخدمة',
-  full:{src:'img/b15.png',w:306,h:287,cap:'ريندر طاولة الخدمة'},
+  full:{src:'img/b15.png',w:306,h:287,cap:'تصميم طاولة الخدمة'},
   mats:[
    {c:'M-36',n:'أبيض — سطح الطاولة',smp:'W202',col:'#cecece',x:100,y:80},
    {c:'M-37',n:'أسود — قاعدة الطاولة',smp:'B811',col:'#141414',x:125,y:180,m:'BLACK Melamine Boards Finishes'}]},
  {id:'b16',item:'JS-22',t:'السقف الخشبي المعلق',
-  full:{src:'img/b16.png',w:471,h:222,cap:'ريندر السقف'},
+  full:{src:'img/b16.png',w:471,h:222,cap:'تصميم السقف'},
   mats:[
    {c:'M-38',n:'أصفر — شرائح السقف',smp:'Y812',col:'#b48445',x:447,y:72},
    {c:'M-39',n:'أبيض — شرائح السقف',smp:'W202',col:'#bca88d',x:110,y:76}]}];
@@ -279,7 +279,7 @@ const PH=[['s','العينة','k','الكود'],['g','الكتالوج','sup','�
 const hex=c=>/^#[0-9a-f]{3,8}$/i.test(c)?c:'#ccc';
 const slot=(m,k,l,v,vl)=>{const o=m.lab&&m.lab[k];if(o)l=o[0];return `<figure>${m[k]
  ?`<button type="button" class="big" data-zoom="${esc(m[k])}" data-cap="${esc(m.c+' — '+l)}" aria-label="تكبير ${l}"><img src="${esc(m[k])}" alt="${l} ${esc(m.c)}" loading="lazy"></button>`
- :k==='s'?`<div class="big empty tint" style="background:${hex(m.col)}"><span>${esc(m.tl||'لون الريندر')}</span></div>`:`<div class="big empty">بانتظار الصورة</div>`}<figcaption>${l}</figcaption><div class="pv"><small>${o?o[1]:vl}</small><b${v==='k'&&!o?' class="num"':''}>${esc(o?o[2]:m[v]||B)}</b></div></figure>`};
+ :k==='s'?`<div class="big empty tint" style="background:${hex(m.col)}"><span>${esc(m.tl||'لون التصميم')}</span></div>`:`<div class="big empty">بانتظار الصورة</div>`}<figcaption>${l}</figcaption><div class="pv"><small>${o?o[1]:vl}</small><b${v==='k'&&!o?' class="num"':''}>${esc(o?o[2]:m[v]||B)}</b></div></figure>`};
 const card=(m,i)=>`<article class="mc${ST[m.st]?' s-'+m.st:''}"><div class="mh"><b class="n">${i+1}</b><span class="c">${esc(m.c)}</span><h4>${esc(m.n)}</h4>${ST[m.st]?`<span class="st"><b class="num">${m.st}</b> ${ST[m.st]}</span>`:''}</div>
  ${m.txt?`<p class="tx">${esc(m.txt)}</p>`:`<div class="vs">${PH.map(([k,l,v,vl])=>slot(m,k,l,v,vl)).join('')}</div>`}
  ${m.m?`<p class="spec">الخامة: ${esc(m.m)}</p>`:''}${m.note?`<p class="cn"><b>ملاحظة المصمم:</b> ${esc(m.note)}</p>`:''}${m.spec?`<p class="spec">${esc(m.spec)}</p>`:''}</article>`;
