@@ -131,7 +131,6 @@ td b{font-weight:800}
 </style>
 <section id="project">
  <h2 class="sec">بيانات المشروع <span class="en">Project Data</span></h2>
- <p class="warn">مافيش تصنيع لأي بند قبل ما ياخد كود A أو B.</p>
  <table class="kv"><tbody id="pj"></tbody></table>
 </section>
 
@@ -156,8 +155,6 @@ footer p{margin:4px 0 0;color:var(--g);font-family:var(--en);font-size:13.5px;le
  <h2 class="sec">أكواد الاعتماد والتوقيعات <span class="en">Approval</span></h2>
  <p class="lead">العينة المعتمدة بتتختم، وبتتحفظ نسخة منها في الموقع ونسخة في المصنع، والتصنيع بيتسلّم عليها.</p>
  <div class="codes" id="cd"></div>
- <h3 style="font-size:17px;font-weight:800;margin:0 0 6px">ملاحظات الاستشاري</h3>
- <div class="rule"></div><div class="rule"></div><div class="rule" style="margin-bottom:28px"></div>
  <table class="stack"><thead><tr><th>الجهة</th><th>الاسم</th><th>التوقيع</th><th>التاريخ</th><th>الختم</th></tr></thead><tbody id="sg"></tbody></table>
 </section>
 
@@ -325,12 +322,12 @@ function draw(){
 const ro=new ResizeObserver(draw);document.querySelectorAll('.board').forEach(b=>ro.observe(b));
 addEventListener('load',draw);if(document.fonts)document.fonts.ready.then(draw);
 
-const pj=[['المشروع','مكتب مخازن العناية — المقر الرئيسي — دور الموظفين'],['المالك','مخازن العناية'],['الاستشاري / مكتب التصميم','VIVID DESIGN'],['المقاول',''],['مقاول الباطن / مصنع النجارة',''],['رقم التقديم','INY-JNR-MS-001'],['رقم المراجعة','00'],['تاريخ التقديم',''],['القسم','الأعمال الخشبية (Joinery Works)'],['المخططات المرجعية',''],['بند المواصفات المرجعي','']];
+const pj=[['المشروع','مكتب مخازن العناية — المقر الرئيسي — دور الموظفين'],['المالك','مخازن العناية'],['مكتب التصميم','VIVID DESIGN'],['إدارة المشاريع','شركة أسلاك'],['المقاول',''],['مقاول الباطن / مصنع النجارة',''],['رقم التقديم','INY-JNR-MS-001'],['رقم المراجعة','00'],['تاريخ التقديم','15 / 12 / 2026'],['القسم','الأعمال الخشبية (Joinery Works)'],['المخططات المرجعية',''],['بند المواصفات المرجعي','']];
 $('pj').innerHTML=pj.map(([k,v])=>`<tr><td>${k}</td><td>${esc(v)}</td></tr>`).join('');
 
 const cd=[['A','معتمد','نبدأ التصنيع','#1E8E5A'],['B','معتمد مع ملاحظات','نصنّع وننفّذ الملاحظات، من غير إعادة تقديم','#D9772E'],['C','يعاد التقديم','ممنوع التصنيع، نعدّل ونقدّم بمراجعة جديدة','#111'],['D','مرفوض','نقدّم بديل جديد','#C8102E']];
 $('cd').innerHTML=cd.map(c=>`<div><b style="color:${c[3]}">${c[0]}</b><strong>${c[1]}</strong><span>${c[2]}</span></div>`).join('');
-const sg=['المقاول (مقدّم العينة)','الاستشاري / مكتب التصميم — VIVID DESIGN','المالك — مخازن العناية'];
+const sg=['المقاول (مقدّم العينة)','مكتب التصميم — VIVID DESIGN','المالك — مخازن العناية'];
 $('sg').innerHTML=sg.map(s=>`<tr><td><b>${s}</b></td><td></td><td></td><td></td><td></td></tr>`).join('');
 
 // image viewer
