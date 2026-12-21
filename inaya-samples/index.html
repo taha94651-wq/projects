@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl" style="direction:rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>اعتماد عينات الأعمال الخشبية لدور الموظفين بمكتب الإدارة، مخازن العناية</title>
-<meta name="description" content="لوحات خامات الأعمال الخشبية لدور الموظفين بالمقر الرئيسي لمخازن العناية: كل خامة بعينتها وكتالوجها وحالة اعتمادها.">
+<title>اعتماد عينات الأعمال الخشبية لدور الموظفين ودور الإدارة، مخازن العناية</title>
+<meta name="description" content="لوحات خامات الأعمال الخشبية لدور الموظفين ودور الإدارة بالمقر الرئيسي لمخازن العناية: كل خامة بعينتها وكتالوجها وحالة اعتمادها.">
 <meta name="robots" content="noindex,nofollow">
 <meta property="og:type" content="website">
-<meta property="og:title" content="اعتماد عينات الأعمال الخشبية لدور الموظفين بمكتب الإدارة، مخازن العناية">
-<meta property="og:description" content="لوحات خامات الأعمال الخشبية لدور الموظفين بالمقر الرئيسي لمخازن العناية: كل خامة بعينتها وكتالوجها وحالة اعتمادها.">
+<meta property="og:title" content="اعتماد عينات الأعمال الخشبية لدور الموظفين ودور الإدارة، مخازن العناية">
+<meta property="og:description" content="لوحات خامات الأعمال الخشبية لدور الموظفين ودور الإدارة بالمقر الرئيسي لمخازن العناية: كل خامة بعينتها وكتالوجها وحالة اعتمادها.">
 <meta property="og:image" content="https://taha94651-wq.github.io/projects/inaya-samples/img/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:url" content="https://taha94651-wq.github.io/projects/inaya-samples/">
@@ -43,10 +43,15 @@ a{color:inherit}
 .hero h1{margin:0;font-weight:900;font-size:clamp(28px,4vw,42px);line-height:1.2}
 .hero p{margin:4px 0 0;font-weight:700;font-size:17px}
 .hero .sub{margin-top:2px;color:var(--g);font-size:13px;font-weight:600}
-.fl{display:inline-flex;gap:4px;margin-top:14px;padding:4px;border-radius:999px;background:var(--soft);border:1.5px solid var(--ln)}
-.fl button{font:inherit;font-weight:800;font-size:16px;min-height:44px;padding:6px 22px;border:0;border-radius:999px;background:none;color:#444;cursor:pointer}
-.fl button[aria-selected=true]{background:var(--k);color:#fff}
-.fl button:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+.fl{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.fl a{text-decoration:none;font-weight:800;font-size:16px;min-height:44px;display:inline-flex;align-items:center;padding:6px 22px;border-radius:999px;border:1.5px solid var(--k);background:var(--k);color:#fff}
+.fl a+a{background:#fff;color:var(--k)}
+.fl a:hover{background:var(--or);border-color:var(--or);color:var(--k)}
+.floor{margin-top:30px;scroll-margin-top:70px}
+.fh{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin:0 0 12px;padding:12px 18px;border-radius:14px;background:var(--k);color:#fff;font-size:22px;font-weight:900;line-height:1.3}
+.fh small{font-size:14px;font-weight:700;color:#ccc}
+.fh::before{content:"";align-self:stretch;width:8px;border-radius:4px;background:var(--fc,#E0B000)}
+#admin .fh{--fc:#7a4e2d}
 [hidden]{display:none!important}
 .meta{display:flex;flex-wrap:wrap;gap:8px 28px;margin:16px 0 0;padding-top:12px;border-top:1px solid var(--ln)}
 .meta div{min-width:110px}
@@ -60,14 +65,14 @@ h2.sec .en{font-size:12px;color:var(--g);font-weight:600}
 </style>
 <header class="top"><div class="w">
  <img src="images/vivid-logo.png" alt="VIVID DESIGN">
- <nav class="nav" aria-label="الأقسام"><a href="#boards" data-s="boards">لوحات الخامات</a><a href="#project" data-s="project">بيانات المشروع</a><a href="#sign" data-s="sign">الاعتماد والتوقيع</a></nav>
+ <nav class="nav" aria-label="الأقسام"><a href="#staff" data-s="staff">دور الموظفين</a><a href="#admin" data-s="admin">دور الإدارة</a><a href="#project" data-s="project">بيانات المشروع</a><a href="#sign" data-s="sign">الاعتماد والتوقيع</a></nav>
 </div></header>
 
 <main class="w">
 <section class="hero">
  <h1>اعتماد عينات الأعمال الخشبية</h1>
- <p id="hp">مكتب مخازن العناية — المقر الرئيسي — دور الموظفين</p>
- <div class="fl" role="tablist" aria-label="الدور"><button type="button" role="tab" data-f="s" aria-selected="true">دور الموظفين</button><button type="button" role="tab" data-f="a" aria-selected="false">دور الإدارة</button></div>
+ <p>مكتب مخازن العناية — المقر الرئيسي — دور الموظفين ودور الإدارة</p>
+ <nav class="fl" aria-label="الأدوار"><a href="#staff">دور الموظفين</a><a href="#admin">دور الإدارة</a></nav>
  <div class="sub en">Joinery Works · Material Samples</div>
  <dl class="meta"><div><dt>SUBMITTAL</dt><dd class="num">INY-JNR-MS-001</dd></div><div><dt>REV</dt><dd class="num">00</dd></div><div><dt>BOARDS</dt><dd id="mb">—</dd></div><div><dt>APPROVED</dt><dd class="num" id="ma">—</dd></div></dl>
 </section>
@@ -121,10 +126,10 @@ h2.sec .en{font-size:12px;color:var(--g);font-weight:600}
 .note{font-size:13px;color:var(--g);margin:0}
 </style>
 <section id="boards">
- <h2 class="sec">لوحات الخامات — <span id="fn">دور الموظفين</span> <span class="en">Material Boards</span></h2>
+ <h2 class="sec">لوحات الخامات <span class="en">Material Boards</span></h2>
  <p class="lead">تحمل كل خامة في التصميم رقمًا يربطها ببطاقة عينتها، وتعرض البطاقة صورة العينة وكودها، وصورة الكتالوج واسم المورد. اضغط على أي صورة لتكبيرها.</p>
- <nav class="chips" id="bc" aria-label="اللوحات"></nav>
- <div id="bl"></div>
+ <div class="floor" id="staff"><h3 class="fh">دور الموظفين <small id="ns"></small></h3><nav class="chips" id="bc-s" aria-label="لوحات دور الموظفين"></nav><div id="bl-s"></div></div>
+ <div class="floor" id="admin"><h3 class="fh">دور الإدارة <small id="na"></small></h3><nav class="chips" id="bc-a" aria-label="لوحات دور الإدارة"></nav><div id="bl-a"></div></div>
  <p class="note">ألوان البطاقات تقريبية مأخوذة من التصميم، والاعتماد على العينة الفعلية.</p>
 </section>
 
@@ -312,7 +317,7 @@ const shot=(o,alt,over)=>`<div class="shot" style="max-width:${Math.round(o.w*1.
 const on=(b,m)=>m.on||(b.zoom&&b.zoom.x!=null?'z':'f');
 const marks=(b,o,t)=>b.mats.map((m,i)=>[{x:m.x,y:m.y,on:on(b,m),main:1},...(m.also||[])].map(q=>q.on===t?`<b class="mk"${q.main?` data-i="${i}"`:''} style="left:${q.x/o.w*100}%;top:${q.y/o.h*100}%">${i+1}</b>`:'').join('')).join('');
 
-$('bl').innerHTML=BOARDS.map(b=>{
+const board=b=>{
  const f=b.full,z=b.zoom;
  const crop=z&&z.x!=null;
  const cols=crop?'minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr)':z?'minmax(0,0.8fr) minmax(0,1fr)':f.h>f.w?'minmax(0,1fr) minmax(0,1fr)':'minmax(0,1.6fr) minmax(0,1fr)';
@@ -323,20 +328,13 @@ $('bl').innerHTML=BOARDS.map(b=>{
   ${crop?`<div><p class="cap">${esc(z.cap)}</p>${shot(z,z.cap,marks(b,z,'z'))}</div>`:''}
   <div class="cards">${b.mats.map(card).join('')}</div>
   <svg class="lines" aria-hidden="true"></svg>
- </div></article>`}).join('');
-$('bc').innerHTML=BOARDS.map(b=>`<a href="#${b.id}" data-f="${b.fl||'s'}"><span class="num">${esc(b.item)}</span>${esc(b.t)}</a>`).join('');
-const FL={s:'دور الموظفين',a:'دور الإدارة'};
-function setFloor(f,push){
- if(!FL[f])f='s';
- document.querySelectorAll('[data-f]').forEach(e=>{if(e.closest('.fl'))e.setAttribute('aria-selected',e.dataset.f===f);else e.hidden=e.dataset.f!==f});
- const bs=BOARDS.filter(b=>(b.fl||'s')===f),all=bs.flatMap(b=>b.mats),place='مكتب مخازن العناية — المقر الرئيسي — '+FL[f];
- $('ma').textContent=all.filter(m=>m.st==='A'||m.st==='B').length+' / '+all.length;
- $('mb').textContent=bs.length+(bs.length>2&&bs.length<11?' لوحات':' لوحة')+' · '+all.length+' خامة';
- $('fn').textContent=FL[f];$('hp').textContent=place;const pp=$('pjp');if(pp)pp.textContent=place;
- if(push)history.replaceState(null,'',f==='a'?'#admin':location.pathname+location.search);
- requestAnimationFrame(draw);
-}
-document.querySelector('.fl').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setFloor(b.dataset.f,1)});
+ </div></article>`};
+const cnt=bs=>{const all=bs.flatMap(b=>b.mats);return [bs.length+(bs.length>2&&bs.length<11?' لوحات':' لوحة')+' · '+all.length+(all.length>2&&all.length<11?' خامات':' خامة'),all.filter(m=>m.st==='A'||m.st==='B').length+' / '+all.length]};
+for(const f of ['s','a']){const bs=BOARDS.filter(b=>(b.fl||'s')===f);
+ $('bl-'+f).innerHTML=bs.map(board).join('');
+ $('bc-'+f).innerHTML=bs.map(b=>`<a href="#${b.id}"><span class="num">${esc(b.item)}</span>${esc(b.t)}</a>`).join('');
+ const [n,a]=cnt(bs);$(f==='s'?'ns':'na').textContent=n+' · المعتمد '+a}
+{const [n,a]=cnt(BOARDS);$('mb').textContent=n;$('ma').textContent=a}
 
 function draw(){
  document.querySelectorAll('.board').forEach(bd=>{
@@ -357,9 +355,9 @@ function draw(){
 const ro=new ResizeObserver(draw);document.querySelectorAll('.board').forEach(b=>ro.observe(b));
 addEventListener('load',draw);if(document.fonts)document.fonts.ready.then(draw);
 
-const pj=[['المشروع','مكتب مخازن العناية — المقر الرئيسي — دور الموظفين'],['المالك','مخازن العناية'],['مكتب التصميم','VIVID DESIGN'],['إدارة المشاريع','شركة أثلاث'],['المقاول',''],['مقاول الباطن / مصنع النجارة',''],['رقم التقديم','INY-JNR-MS-001'],['رقم المراجعة','00'],['تاريخ التقديم','15 / 12 / 2026'],['القسم','الأعمال الخشبية (Joinery Works)'],['المخططات المرجعية',''],['بند المواصفات المرجعي','']];
-$('pj').innerHTML=pj.map(([k,v])=>`<tr><td>${k}</td><td${k==='المشروع'?' id="pjp"':''}>${esc(v)}</td></tr>`).join('');
-const fromHash=()=>{const h=location.hash.slice(1),bd=BOARDS.find(b=>b.id===h);setFloor(h==='admin'?'a':bd?(bd.fl||'s'):'s')};fromHash();addEventListener('hashchange',fromHash);
+const pj=[['المشروع','مكتب مخازن العناية — المقر الرئيسي — دور الموظفين ودور الإدارة'],['المالك','مخازن العناية'],['مكتب التصميم','VIVID DESIGN'],['إدارة المشاريع','شركة أثلاث'],['المقاول',''],['مقاول الباطن / مصنع النجارة',''],['رقم التقديم','INY-JNR-MS-001'],['رقم المراجعة','00'],['تاريخ التقديم','15 / 12 / 2026'],['القسم','الأعمال الخشبية (Joinery Works)'],['المخططات المرجعية',''],['بند المواصفات المرجعي','']];
+$('pj').innerHTML=pj.map(([k,v])=>`<tr><td>${k}</td><td>${esc(v)}</td></tr>`).join('');
+
 
 const cd=[['A','معتمد','يبدأ التصنيع','#1E8E5A'],['B','معتمد مع ملاحظات','يبدأ التصنيع مع تنفيذ الملاحظات دون إعادة تقديم','#D9772E'],['C','يعاد التقديم','لا يبدأ التصنيع، وتُعدَّل العينة وتُقدَّم في مراجعة جديدة','#111'],['D','مرفوض','يُقدَّم بديل جديد','#C8102E']];
 $('cd').innerHTML=cd.map(c=>`<div><b style="color:${c[3]}">${c[0]}</b><strong>${c[1]}</strong><span>${c[2]}</span></div>`).join('');
