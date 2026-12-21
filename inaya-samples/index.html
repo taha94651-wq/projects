@@ -43,6 +43,11 @@ a{color:inherit}
 .hero h1{margin:0;font-weight:900;font-size:clamp(28px,4vw,42px);line-height:1.2}
 .hero p{margin:4px 0 0;font-weight:700;font-size:17px}
 .hero .sub{margin-top:2px;color:var(--g);font-size:13px;font-weight:600}
+.fl{display:inline-flex;gap:4px;margin-top:14px;padding:4px;border-radius:999px;background:var(--soft);border:1.5px solid var(--ln)}
+.fl button{font:inherit;font-weight:800;font-size:16px;min-height:44px;padding:6px 22px;border:0;border-radius:999px;background:none;color:#444;cursor:pointer}
+.fl button[aria-selected=true]{background:var(--k);color:#fff}
+.fl button:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+[hidden]{display:none!important}
 .meta{display:flex;flex-wrap:wrap;gap:8px 28px;margin:16px 0 0;padding-top:12px;border-top:1px solid var(--ln)}
 .meta div{min-width:110px}
 .meta dt{font-family:var(--en);font-weight:600;letter-spacing:.2em;font-size:11.5px;color:var(--g)}
@@ -61,7 +66,8 @@ h2.sec .en{font-size:12px;color:var(--g);font-weight:600}
 <main class="w">
 <section class="hero">
  <h1>اعتماد عينات الأعمال الخشبية</h1>
- <p>مكتب مخازن العناية — المقر الرئيسي — دور الموظفين</p>
+ <p id="hp">مكتب مخازن العناية — المقر الرئيسي — دور الموظفين</p>
+ <div class="fl" role="tablist" aria-label="الدور"><button type="button" role="tab" data-f="s" aria-selected="true">دور الموظفين</button><button type="button" role="tab" data-f="a" aria-selected="false">دور الإدارة</button></div>
  <div class="sub en">Joinery Works · Material Samples</div>
  <dl class="meta"><div><dt>SUBMITTAL</dt><dd class="num">INY-JNR-MS-001</dd></div><div><dt>REV</dt><dd class="num">00</dd></div><div><dt>BOARDS</dt><dd id="mb">—</dd></div><div><dt>APPROVED</dt><dd class="num" id="ma">—</dd></div></dl>
 </section>
@@ -115,7 +121,7 @@ h2.sec .en{font-size:12px;color:var(--g);font-weight:600}
 .note{font-size:13px;color:var(--g);margin:0}
 </style>
 <section id="boards">
- <h2 class="sec">لوحات الخامات <span class="en">Material Boards</span></h2>
+ <h2 class="sec">لوحات الخامات — <span id="fn">دور الموظفين</span> <span class="en">Material Boards</span></h2>
  <p class="lead">تحمل كل خامة في التصميم رقمًا يربطها ببطاقة عينتها، وتعرض البطاقة صورة العينة وكودها، وصورة الكتالوج واسم المورد. اضغط على أي صورة لتكبيرها.</p>
  <nav class="chips" id="bc" aria-label="اللوحات"></nav>
  <div id="bl"></div>
@@ -202,7 +208,7 @@ const BOARDS=[
    {c:'M-10',n:'رمادي — البانل الأمامي والأدراج',smp:'G5013',col:'#69605a',x:320,y:300,also:[{x:155,y:155,on:'z'},{x:60,y:148,on:'z'}]},
    {c:'M-11',n:'أصفر — الجوانب',smp:'Y812',col:'#c49e0e',x:520,y:330,also:[{x:186,y:140,on:'z'}]},
    {c:'M-27',n:'أبيض — سطح المكتب وسطح الأدراج',smp:'W202',col:'#c0c0c0',x:60,y:95,on:'z',also:[{x:70,y:113,on:'z'}]}]},
- {id:'b17',item:'JS-23',t:'وحدة الورك ستيشن لدور الإدارة',
+ {id:'b17',fl:'a',item:'JS-23',t:'وحدة الورك ستيشن لدور الإدارة',
   full:{src:'img/b17.webp',w:1020,h:637,cap:'تصميم وحدة الورك ستيشن لدور الإدارة'},
   mats:[
    {c:'M-40',n:'بني — قشرة البانل الطرفي والأدراج',smp:'VEN1',col:'#5a3520',x:850,y:380,also:[{x:295,y:455,on:'f'}]},
@@ -298,16 +304,26 @@ $('bl').innerHTML=BOARDS.map(b=>{
  const crop=z&&z.x!=null;
  const cols=crop?'minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr)':z?'minmax(0,0.8fr) minmax(0,1fr)':f.h>f.w?'minmax(0,1fr) minmax(0,1fr)':'minmax(0,1.6fr) minmax(0,1fr)';
  const rect=crop?`<svg viewBox="0 0 ${f.w} ${f.h}" aria-hidden="true"><rect x="${z.x}" y="${z.y}" width="${z.w}" height="${z.h}"/></svg>`:'';
- return `<article class="piece" id="${b.id}"><div class="ph"><h3>${esc(b.t)}</h3><span class="badge">${esc(b.item)}</span></div>
+ return `<article class="piece" id="${b.id}" data-f="${b.fl||'s'}"><div class="ph"><h3>${esc(b.t)}</h3><span class="badge">${esc(b.item)}</span></div>
  <div class="board" style="grid-template-columns:${cols}">
   <div class="full"><p class="cap">${esc(f.cap)}</p>${shot(f,f.cap+' — '+b.t,rect+marks(b,f,'f'))}${z&&!crop?`<p class="cap" style="margin-top:14px">${esc(z.cap)}</p>${shot(z,z.cap,marks(b,z,'z'))}`:''}</div>
   ${crop?`<div><p class="cap">${esc(z.cap)}</p>${shot(z,z.cap,marks(b,z,'z'))}</div>`:''}
   <div class="cards">${b.mats.map(card).join('')}</div>
   <svg class="lines" aria-hidden="true"></svg>
  </div></article>`}).join('');
-$('bc').innerHTML=BOARDS.map(b=>`<a href="#${b.id}"><span class="num">${esc(b.item)}</span>${esc(b.t)}</a>`).join('');
-{const all=BOARDS.flatMap(b=>b.mats);$('ma').textContent=all.filter(m=>m.st==='A'||m.st==='B').length+' / '+all.length}
-$('mb').textContent=BOARDS.length+' لوحات · '+BOARDS.reduce((a,b)=>a+b.mats.length,0)+' خامة';
+$('bc').innerHTML=BOARDS.map(b=>`<a href="#${b.id}" data-f="${b.fl||'s'}"><span class="num">${esc(b.item)}</span>${esc(b.t)}</a>`).join('');
+const FL={s:'دور الموظفين',a:'دور الإدارة'};
+function setFloor(f,push){
+ if(!FL[f])f='s';
+ document.querySelectorAll('[data-f]').forEach(e=>{if(e.closest('.fl'))e.setAttribute('aria-selected',e.dataset.f===f);else e.hidden=e.dataset.f!==f});
+ const bs=BOARDS.filter(b=>(b.fl||'s')===f),all=bs.flatMap(b=>b.mats),place='مكتب مخازن العناية — المقر الرئيسي — '+FL[f];
+ $('ma').textContent=all.filter(m=>m.st==='A'||m.st==='B').length+' / '+all.length;
+ $('mb').textContent=bs.length+(bs.length>2&&bs.length<11?' لوحات':' لوحة')+' · '+all.length+' خامة';
+ $('fn').textContent=FL[f];$('hp').textContent=place;const pp=$('pjp');if(pp)pp.textContent=place;
+ if(push)history.replaceState(null,'',f==='a'?'#admin':location.pathname+location.search);
+ requestAnimationFrame(draw);
+}
+document.querySelector('.fl').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setFloor(b.dataset.f,1)});
 
 function draw(){
  document.querySelectorAll('.board').forEach(bd=>{
@@ -329,7 +345,8 @@ const ro=new ResizeObserver(draw);document.querySelectorAll('.board').forEach(b=
 addEventListener('load',draw);if(document.fonts)document.fonts.ready.then(draw);
 
 const pj=[['المشروع','مكتب مخازن العناية — المقر الرئيسي — دور الموظفين'],['المالك','مخازن العناية'],['مكتب التصميم','VIVID DESIGN'],['إدارة المشاريع','شركة أثلاث'],['المقاول',''],['مقاول الباطن / مصنع النجارة',''],['رقم التقديم','INY-JNR-MS-001'],['رقم المراجعة','00'],['تاريخ التقديم','15 / 12 / 2026'],['القسم','الأعمال الخشبية (Joinery Works)'],['المخططات المرجعية',''],['بند المواصفات المرجعي','']];
-$('pj').innerHTML=pj.map(([k,v])=>`<tr><td>${k}</td><td>${esc(v)}</td></tr>`).join('');
+$('pj').innerHTML=pj.map(([k,v])=>`<tr><td>${k}</td><td${k==='المشروع'?' id="pjp"':''}>${esc(v)}</td></tr>`).join('');
+const fromHash=()=>{const h=location.hash.slice(1),bd=BOARDS.find(b=>b.id===h);setFloor(h==='admin'?'a':bd?(bd.fl||'s'):'s')};fromHash();addEventListener('hashchange',fromHash);
 
 const cd=[['A','معتمد','يبدأ التصنيع','#1E8E5A'],['B','معتمد مع ملاحظات','يبدأ التصنيع مع تنفيذ الملاحظات دون إعادة تقديم','#D9772E'],['C','يعاد التقديم','لا يبدأ التصنيع، وتُعدَّل العينة وتُقدَّم في مراجعة جديدة','#111'],['D','مرفوض','يُقدَّم بديل جديد','#C8102E']];
 $('cd').innerHTML=cd.map(c=>`<div><b style="color:${c[3]}">${c[0]}</b><strong>${c[1]}</strong><span>${c[2]}</span></div>`).join('');
