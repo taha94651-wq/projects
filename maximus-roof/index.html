@@ -35,7 +35,7 @@ nav a{color:#fff;text-decoration:none;font-weight:500;font-size:15px;padding:10p
 nav a:hover,nav a.on{border-color:var(--beige)}
 .hero{background:var(--brand);color:#E4DCF3;padding-block:clamp(48px,8vw,104px) 40px}
 .hero h1{color:#fff;font-size:clamp(36px,6.4vw,76px);font-weight:700;letter-spacing:-.02em;max-width:15ch}
-.hero .loc{font-weight:500;margin-bottom:16px}
+.hero .loc{font-weight:500;margin-bottom:16px}.loc span{display:block;font-weight:400;color:#D9CCF0}
 .hero .sub{font-size:clamp(18px,2vw,22px);max-width:46ch;margin:22px 0 32px}
 .btn{display:inline-flex;align-items:center;min-height:50px;padding:10px 24px;background:#fff;color:var(--deep);font-weight:600;text-decoration:none;border:2px solid #fff}
 .btn:hover{background:var(--beige)}
@@ -132,7 +132,7 @@ html[lang=ar]{--h:Cairo,Arial,sans-serif}html[lang=ar] body{font-family:Cairo,Ar
 <nav aria-label="Sections"><a href="#existing">Existing</a><a href="#videos">Videos</a><a href="#scope">Scope</a><a href="#summary">Summary</a></nav><button id="lang" lang="ar">العربية</button></div></header>
 <main id="top">
 <div class="hero"><div class="w">
-<p class="loc">Maximus Head Office, Roof Level</p>
+<p class="loc">Maximus Head Office, Roof Level<span>King Abdulaziz Road, Ar Rabi, Riyadh 13316</span></p>
 <h1>Existing Conditions &amp; Scope Definition</h1>
 <p class="sub">Design area under the new licence and strip-out scope for the remaining areas</p>
 <div class="dl"><a class="btn boq" href="assets/BOQ_Site_Preparation.xlsx" download>Download BOQ (Site Preparation)</a><a class="btn alt" href="assets/Maximus_Roof_Level_Scope_Presentation.pdf" download>Download Presentation (PDF)</a></div>
@@ -191,7 +191,7 @@ html[lang=ar]{--h:Cairo,Arial,sans-serif}html[lang=ar] body{font-family:Cairo,Ar
 <div><h3>Scope B: Strip-out Works</h3><p>All existing works outside the design area boundary are removed in preparation for the new layout.</p><ul><li>Offices and meeting room</li><li>Prayer rooms and toilets</li><li>Roof warehouse</li></ul><p class="small">Reference: existing layout plan and Site Preparation BOQ</p></div></div>
 </div></section>
 </main>
-<footer><div class="w"><img src="assets/logo.png" alt="Maximus" width="489" height="196"><p>Maximus Head Office, Roof Level<br>Existing Conditions &amp; Scope Definition, Rev A</p><div class="dl"><a class="btn boq" href="assets/BOQ_Site_Preparation.xlsx" download>Download BOQ (Site Preparation)</a><a class="btn alt" href="assets/Maximus_Roof_Level_Scope_Presentation.pdf" download>Download Presentation (PDF)</a></div></div></footer>
+<footer><div class="w"><img src="assets/logo.png" alt="Maximus" width="489" height="196"><p>Maximus Head Office, Roof Level<br>Existing Conditions &amp; Scope Definition, Rev A<br>King Abdulaziz Road, Ar Rabi, Riyadh 13316</p><div class="dl"><a class="btn boq" href="assets/BOQ_Site_Preparation.xlsx" download>Download BOQ (Site Preparation)</a><a class="btn alt" href="assets/Maximus_Roof_Level_Scope_Presentation.pdf" download>Download Presentation (PDF)</a></div></div></footer>
 
 <dialog id="dlg" aria-label="Image viewer"><div class="bar"><p id="cap"></p><button class="nv" data-a="prev" aria-label="Previous">‹</button><button class="nv" data-a="next" aria-label="Next">›</button><button data-a="out" aria-label="Zoom out">−</button><button data-a="in" aria-label="Zoom in">+</button><button data-a="fit" aria-label="Fit to screen">⤢</button><button data-a="close" aria-label="Close">×</button></div><div class="stage"><img id="big" alt="" draggable="false"></div></dialog>
 <script>
@@ -269,6 +269,7 @@ $$('section.s,#tour').forEach(s=>io.observe(s));
 
 /* Arabic: keyed by the exact English text. English is the default; ?lang=ar opens the page in Arabic. */
 const AR={
+"King Abdulaziz Road, Ar Rabi, Riyadh 13316":"طريق الملك عبدالعزيز، الربيع، الرياض 13316",
 "Download Presentation (PDF)":"تحميل العرض (PDF بالإنجليزية)",
 "Existing":"الوضع القائم",
 "Videos":"الفيديو",
