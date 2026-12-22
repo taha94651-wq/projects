@@ -14,7 +14,7 @@
 <meta name="theme-color" content="#543291">
 <link rel="icon" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
 <style>
 :root{--brand:#543291;--deep:#3A1F6B;--ink:#241A3B;--beige:#F3EEE6;--line:#E2DCEB;--body:#4E4862;--muted:#6F6883;--green:#0E7C5E;--red:#C4302B;--amber:#E07A00;--h:"Space Grotesk",Arial,sans-serif;color-scheme:light}
 *{box-sizing:border-box;min-width:0}
@@ -29,7 +29,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 header{position:sticky;top:0;z-index:10;background:var(--brand);color:#fff}
 header .w{display:flex;align-items:center;gap:24px;height:60px}
 header img{height:44px;width:auto}
-nav{display:flex;gap:4px;margin-left:auto}
+nav{display:flex;gap:4px;margin-inline-start:auto}
+#lang{min-height:40px;padding:4px 14px;background:none;border:1px solid #fff;color:#fff;font:600 15px/1.2 Cairo,Inter,sans-serif;white-space:nowrap}#lang:hover{background:#fff;color:var(--deep)}
 nav a{color:#fff;text-decoration:none;font-weight:500;font-size:15px;padding:10px 12px;border-bottom:2px solid transparent;white-space:nowrap}
 nav a:hover,nav a.on{border-color:var(--beige)}
 .hero{background:var(--brand);color:#E4DCF3;padding-block:clamp(48px,8vw,104px) 40px}
@@ -38,6 +39,8 @@ nav a:hover,nav a.on{border-color:var(--beige)}
 .hero .sub{font-size:clamp(18px,2vw,22px);max-width:46ch;margin:22px 0 32px}
 .btn{display:inline-flex;align-items:center;min-height:50px;padding:10px 24px;background:#fff;color:var(--deep);font-weight:600;text-decoration:none;border:2px solid #fff}
 .btn:hover{background:var(--beige)}
+.btn.alt{background:none;color:#fff}.btn.alt:hover{background:#ffffff22}
+.dl{display:flex;flex-wrap:wrap;gap:12px}
 .meta{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:16px 32px;margin-top:clamp(40px,6vw,72px);padding-top:20px;border-top:1px solid #ffffff55}
 .meta dt{font-size:14px;color:#D9CCF0}.meta dd{color:#fff;font-weight:500}
 section.s{padding-block:clamp(48px,7vw,88px)}
@@ -47,10 +50,10 @@ section.s{padding-block:clamp(48px,7vw,88px)}
 .plan{display:grid;grid-template-columns:minmax(260px,1fr) 2.1fr;gap:clamp(20px,3.5vw,48px);align-items:start}
 .plan h3{font-size:26px;margin-bottom:14px}
 .plan p+p,.plan ul+p,.plan p+ul{margin-top:12px}
-ul{padding-left:20px}li::marker{color:var(--brand)}
+ul{padding-inline-start:20px}li::marker{color:var(--brand)}
 .z{display:block;width:100%;padding:0;border:1px solid var(--line);background:#fff;cursor:zoom-in;position:relative}
 .z img{width:100%;height:auto}
-.z span{position:absolute;right:10px;bottom:10px;background:var(--deep);color:#fff;font-size:14px;font-weight:500;padding:5px 12px}
+.z span{position:absolute;inset-inline-end:10px;bottom:10px;background:var(--deep);color:#fff;font-size:14px;font-weight:500;padding:5px 12px}
 .lg{display:grid;gap:8px;margin-top:20px;padding-top:16px;border-top:1px solid var(--line);color:var(--ink);font-weight:500;font-size:15px}
 .lg div{display:flex;align-items:center;gap:12px}
 .lg i{flex:none;width:36px;height:20px}
@@ -77,8 +80,8 @@ ul{padding-left:20px}li::marker{color:var(--brand)}
 .vid{background:#1B1230}.vid video{display:block;width:100%;aspect-ratio:9/16;object-fit:contain}
 .tour h4{font:600 24px/1.25 var(--h);color:var(--ink);margin:0 0 8px}
 .chs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
-.chs button{min-height:44px;padding:8px 14px;background:#fff;border:1px solid var(--brand);color:var(--deep);font-weight:500;font-size:15px}
-.chs button b{font:600 14px var(--h);color:var(--muted);margin-right:8px;font-variant-numeric:tabular-nums}
+.chs button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;background:#fff;border:1px solid var(--brand);color:var(--deep);font-weight:500;font-size:15px}
+.chs button b{font:600 14px var(--h);color:var(--muted);font-variant-numeric:tabular-nums}
 .chs button:hover{background:#EFEAF7}.chs button[aria-current=true]{background:var(--brand);color:#fff}.chs button[aria-current=true] b{color:#E4DCF3}
 #vm{display:block;width:100%;height:auto;border:1px solid var(--line);margin-bottom:8px}
 #vz{stroke-width:8}#vz.gz{fill:#0E7C5E38;stroke:var(--green)}#vz.rz{fill:#C4302B2b;stroke:var(--red)}
@@ -97,7 +100,7 @@ ul{padding-left:20px}li::marker{color:var(--brand)}
 .scope .lg{border-color:#d6cde0}
 .tabs{display:grid;grid-template-columns:repeat(4,1fr);margin-bottom:28px;border:2px solid var(--brand)}
 .tabs button{border:0;background:#fff;padding:12px 8px;min-height:48px;font:600 16px/1.25 var(--h);color:var(--brand)}
-.tabs button+button{border-left:1px solid var(--brand)}
+.tabs button+button{border-inline-start:1px solid var(--brand)}
 .tabs button[aria-selected=true]{background:var(--brand);color:#fff}
 .tabs button:not([aria-selected=true]):hover{background:#EFEAF7}
 [hidden]{display:none!important}
@@ -110,7 +113,7 @@ ul{padding-left:20px}li::marker{color:var(--brand)}
 .sum h3{font-size:26px;margin-bottom:10px}.sum ul{margin-block:12px}
 footer{background:var(--brand);color:#E4DCF3;padding-block:36px}
 footer .w{display:flex;align-items:center;gap:20px 28px;flex-wrap:wrap}
-footer img{height:72px;width:auto}footer .btn{margin-left:auto}
+footer img{height:72px;width:auto}footer .dl{margin-inline-start:auto}
 dialog{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#1B1230;color:#fff;overflow:hidden}
 dialog[open]{display:flex;flex-direction:column}
 .bar{display:flex;align-items:center;gap:8px;padding:8px 12px;background:var(--deep)}
@@ -120,18 +123,19 @@ dialog[open]{display:flex;flex-direction:column}
 .stage{flex:1;overflow:hidden;position:relative;touch-action:none;cursor:grab}
 .stage:active{cursor:grabbing}
 .stage img{position:absolute;left:0;top:0;max-width:none;transform-origin:0 0;user-select:none;background:#fff}
+html[lang=ar]{--h:Cairo,Arial,sans-serif}html[lang=ar] body{font-family:Cairo,Arial,sans-serif;line-height:1.75}html[lang=ar] :is(h1,h2,h3,h4){line-height:1.4}html[lang=ar] .hero h1{letter-spacing:0;max-width:18ch}.stage,.pin,.chs b{direction:ltr}.chs b{unicode-bidi:isolate}
 @media(max-width:900px){.tour{grid-template-columns:1fr}.vid video{max-height:74vh}.walk{grid-template-columns:1fr}.map{order:-1}.view .z img{height:auto;max-height:440px}.plan{grid-template-columns:1fr}.plan .z{order:-1}.gal{grid-template-columns:1fr 1fr}}
-@media(max-width:640px){.pin{width:28px;height:28px;margin:-14px 0 0 -14px;font-size:13px;border-width:2px}.bar{flex-wrap:wrap}.bar p{flex:1 0 100%}.bar button{flex:1}header .w{gap:8px}header img{height:34px}nav{margin-inline:auto -8px}nav a{padding:10px 6px;font-size:14px}nav{gap:0}.meta{grid-template-columns:1fr 1fr}.gal,.sum{grid-template-columns:1fr}.tabs{grid-template-columns:1fr 1fr}.tabs button:nth-child(3){border-left:0}.tabs button:nth-child(n+3){border-top:1px solid var(--brand)}.card .z img{height:340px}footer .btn{margin-left:0}}
+@media(max-width:640px){.pin{width:28px;height:28px;margin:-14px 0 0 -14px;font-size:13px;border-width:2px}.bar{flex-wrap:wrap}.bar p{flex:1 0 100%}.bar button{flex:1}html{scroll-padding-top:108px}header .w{flex-wrap:wrap;height:auto;gap:0;padding-block:6px 0}header img{height:36px}#lang{order:1;margin-inline-start:auto}nav{order:2;width:100%;margin:0;gap:0;justify-content:space-between}nav a{padding:9px 4px;font-size:15px}.meta{grid-template-columns:1fr 1fr}.gal,.sum{grid-template-columns:1fr}.tabs{grid-template-columns:1fr 1fr}.tabs button:nth-child(3){border-inline-start:0}.tabs button:nth-child(n+3){border-top:1px solid var(--brand)}.card .z img{height:340px}footer .dl{margin-inline-start:0}}
 @media(prefers-reduced-motion:reduce){#vg{transition:none}.pin,.view .z img{transition:none;animation:none}html{scroll-behavior:auto}}
 </style></head><body>
 <header><div class="w"><a href="#top" aria-label="Back to top"><img src="assets/logo.png" alt="Maximus" width="489" height="196"></a>
-<nav aria-label="Sections"><a href="#existing">Existing</a><a href="#videos">Videos</a><a href="#scope">Scope</a><a href="#summary">Summary</a></nav></div></header>
+<nav aria-label="Sections"><a href="#existing">Existing</a><a href="#videos">Videos</a><a href="#scope">Scope</a><a href="#summary">Summary</a></nav><button id="lang" lang="ar">العربية</button></div></header>
 <main id="top">
 <div class="hero"><div class="w">
 <p class="loc">Maximus Head Office, Roof Level</p>
 <h1>Existing Conditions &amp; Scope Definition</h1>
 <p class="sub">Design area under the new licence and strip-out scope for the remaining areas</p>
-<a class="btn boq" href="assets/BOQ_Site_Preparation.xlsx" download>Download BOQ (Site Preparation)</a>
+<div class="dl"><a class="btn boq" href="assets/BOQ_Site_Preparation.xlsx" download>Download BOQ (Site Preparation)</a><a class="btn alt" href="assets/Maximus_Roof_Level_Scope_Presentation.pdf" download>Download Presentation (PDF)</a></div>
 <dl class="meta"><div><dt>Document</dt><dd>Scope Presentation</dd></div><div><dt>Revision</dt><dd>Rev A</dd></div><div><dt>Date</dt><dd>22 December 2026</dd></div><div><dt>Status</dt><dd>For client review</dd></div></dl>
 </div></div>
 
@@ -187,12 +191,13 @@ dialog[open]{display:flex;flex-direction:column}
 <div><h3>Scope B: Strip-out Works</h3><p>All existing works outside the design area boundary are removed in preparation for the new layout.</p><ul><li>Offices and meeting room</li><li>Prayer rooms and toilets</li><li>Roof warehouse</li></ul><p class="small">Reference: existing layout plan and Site Preparation BOQ</p></div></div>
 </div></section>
 </main>
-<footer><div class="w"><img src="assets/logo.png" alt="Maximus" width="489" height="196"><p>Maximus Head Office, Roof Level<br>Existing Conditions &amp; Scope Definition, Rev A</p><a class="btn boq" href="assets/BOQ_Site_Preparation.xlsx" download>Download BOQ (Site Preparation)</a></div></footer>
+<footer><div class="w"><img src="assets/logo.png" alt="Maximus" width="489" height="196"><p>Maximus Head Office, Roof Level<br>Existing Conditions &amp; Scope Definition, Rev A</p><div class="dl"><a class="btn boq" href="assets/BOQ_Site_Preparation.xlsx" download>Download BOQ (Site Preparation)</a><a class="btn alt" href="assets/Maximus_Roof_Level_Scope_Presentation.pdf" download>Download Presentation (PDF)</a></div></div></footer>
 
 <dialog id="dlg" aria-label="Image viewer"><div class="bar"><p id="cap"></p><button class="nv" data-a="prev" aria-label="Previous">‹</button><button class="nv" data-a="next" aria-label="Next">›</button><button data-a="out" aria-label="Zoom out">−</button><button data-a="in" aria-label="Zoom in">+</button><button data-a="fit" aria-label="Fit to screen">⤢</button><button data-a="close" aria-label="Close">×</button></div><div class="stage"><img id="big" alt="" draggable="false"></div></dialog>
 <script>
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 
+const rtl=()=>document.documentElement.dir=='rtl';
 const PH=[
 ['photo-entrance','Entrance Area','View from the stair core: lift with decorative cladding, large-format porcelain flooring, gypsum ceiling with cove lighting and linear diffusers.'],
 ['photo-sitting','Sitting Area','Round timber-top tables, upholstered chairs, porcelain flooring and track lighting.','Recommendation','Retain the existing gypsum board ceiling and floor finishes where feasible, subject to the client’s requirements.'],
@@ -234,7 +239,7 @@ const TABS=[['design','Design Area'],['proposed','Proposed'],['walls','New Walls
 tl.innerHTML=TABS.map(([i,t])=>`<button role="tab" id="t-${i}" aria-controls="p-${i}">${t}</button>`).join('');
 function tab(i,f){TABS.forEach(([k])=>{const b=$('#t-'+k),on=k==i;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;if(on&&f)b.focus();const p=$('#p-'+k);p.hidden=!on;p.setAttribute('aria-labelledby','t-'+k)})}
 tl.onclick=e=>{const b=e.target.closest('button');if(b)tab(b.id.slice(2))};
-tl.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const i=TABS.findIndex(t=>'t-'+t[0]==document.activeElement.id);tab(TABS[(i+d+4)%4][0],1)}};
+tl.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key]*(rtl()?-1:1);if(d){const i=TABS.findIndex(t=>'t-'+t[0]==document.activeElement.id);tab(TABS[(i+d+4)%4][0],1)}};
 tab('design');
 
 /* viewer: wheel / pinch zoom, drag to pan */
@@ -247,7 +252,7 @@ function show(v){cur=v;big.onload=reset;big.src=`assets/${v}.png`;big.alt=CAP[v]
 const step=d=>{const g=GROUPS.find(g=>g.includes(cur));if(g)show(g[(g.indexOf(cur)+d+g.length)%g.length])};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(b){vp.pause();show(b.dataset.v)}});
 $('.bar').onclick=e=>{const a=e.target.dataset.a;({in:()=>zoom(1.5),out:()=>zoom(1/1.5),fit:reset,close:()=>dlg.close(),prev:()=>step(-1),next:()=>step(1)})[a]?.()};
-dlg.addEventListener('keydown',e=>{({ArrowRight:()=>step(1),ArrowLeft:()=>step(-1),'+':()=>zoom(1.5),'=':()=>zoom(1.5),'-':()=>zoom(1/1.5)})[e.key]?.()});
+dlg.addEventListener('keydown',e=>{({ArrowRight:()=>step(rtl()?-1:1),ArrowLeft:()=>step(rtl()?1:-1),'+':()=>zoom(1.5),'=':()=>zoom(1.5),'-':()=>zoom(1/1.5)})[e.key]?.()});
 dlg.addEventListener('close',()=>pts.clear());
 const loc=e=>{const r=st.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}};
 st.addEventListener('wheel',e=>{e.preventDefault();const p=loc(e);zoom(Math.exp(-e.deltaY*.0015),p.x,p.y)},{passive:false});
@@ -261,4 +266,144 @@ addEventListener('resize',()=>dlg.open&&reset());
 
 const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&$$('nav a').forEach(a=>a.classList.toggle('on',a.hash=='#'+(e.target.id=='tour'?'videos':e.target.id)))),{rootMargin:'-40% 0px -55%'});
 $$('section.s,#tour').forEach(s=>io.observe(s));
+
+/* Arabic: keyed by the exact English text. English is the default; ?lang=ar opens the page in Arabic. */
+const AR={
+"Download Presentation (PDF)":"تحميل العرض (PDF بالإنجليزية)",
+"Existing":"الوضع القائم",
+"Videos":"الفيديو",
+"Scope":"النطاق",
+"Summary":"الملخص",
+"Maximus Head Office, Roof Level":"المقر الرئيسي لماكسيموس، دور السطح",
+"Existing Conditions & Scope Definition":"الوضع القائم وتحديد نطاق الأعمال",
+"Existing Conditions & Scope Definition, Rev A":"الوضع القائم وتحديد نطاق الأعمال، المراجعة A",
+"Design area under the new licence and strip-out scope for the remaining areas":"منطقة التصميم وفق الرخصة الجديدة، ونطاق الإزالة للمناطق المتبقية",
+"Download BOQ (Site Preparation)":"تحميل جدول الكميات (تجهيز الموقع)",
+"Document":"المستند",
+"Scope Presentation":"عرض نطاق الأعمال",
+"Revision":"المراجعة",
+"Rev A":"A",
+"Date":"التاريخ",
+"22 December 2026":"22 ديسمبر 2026",
+"Status":"الحالة",
+"For client review":"لمراجعة العميل",
+"Existing Conditions":"الوضع القائم",
+"Existing Layout":"المخطط القائم",
+"The as-built plan records the roof level before any works: offices, meeting room, prayer rooms, toilets, sitting area and the open roof deck.":"يوضح المخطط حسب التنفيذ دور السطح قبل بدء أي أعمال: المكاتب، وغرفة الاجتماعات، والمصليات، ودورات المياه، ومنطقة الجلوس، والسطح المكشوف.",
+"It is the baseline for defining both the design area and the strip-out scope.":"وهو الأساس المرجعي لتحديد منطقة التصميم ونطاق الإزالة.",
+"Enlarge plan":"تكبير المخطط",
+"Enlarge":"تكبير",
+"Photograph location (indicative); select a number to view":"موقع الصورة (استرشادي)، ويُعرض بالضغط على الرقم",
+"Design area boundary":"حدود منطقة التصميم",
+"Walkthrough Videos":"جولات الفيديو",
+"Position on plan is indicative. Videos are without sound.":"الموقع على المخطط استرشادي، والفيديو بدون صوت.",
+"Site Photographs":"صور الموقع",
+"Scope Definition":"تحديد نطاق الأعمال",
+"Design Area":"منطقة التصميم",
+"The area enclosed by the red dashed line is the approved design area under the new licence. It comprises:":"المنطقة المحددة بالخط الأحمر المتقطع هي منطقة التصميم المعتمدة وفق الرخصة الجديدة، وتشمل:",
+"Stair core and lifts":"بيت الدرج والمصاعد",
+"Sitting area and coffee corner":"منطقة الجلوس وركن القهوة",
+"Vanity area":"منطقة المغاسل",
+"Design area":"منطقة التصميم",
+"Proposed Design Area":"منطقة التصميم المقترحة",
+"Delivered enclosed and open, to be planned and fitted out to the client’s requirements.":"تُسلَّم مغلقة الحدود ومفتوحة من الداخل، ليجري تخطيطها وتجهيزها وفق متطلبات العميل.",
+"Internal area":"المساحة الداخلية",
+"approx. 120 m²":"120 م² تقريبًا",
+"External area":"المساحة الخارجية",
+"approx. 1,100 m²":"1,100 م² تقريبًا",
+"Roof access":"الوصول إلى السطح",
+"Access to the roof will be determined at design stage, per the design proposals and the client’s requirements.":"يُحدد مدخل السطح في مرحلة التصميم وفق المقترحات التصميمية ومتطلبات العميل.",
+"New Walls":"الجدران الجديدة",
+"New walls":"الجدران الجديدة",
+"New blockwork (or partition) walls, highlighted, enclose the design area and separate it from the rest of the roof level.":"جدران جديدة من البلوك (أو القواطع)، موضحة على المخطط، تحيط بمنطقة التصميم وتفصلها عن بقية دور السطح.",
+"Long side, stair core to lift: approx. 7.5 m":"الضلع الطويل، من بيت الدرج إلى المصعد: 7.5 م تقريبًا",
+"Long side, lift to end wall: approx. 6.4 m":"الضلع الطويل، من المصعد إلى الجدار الطرفي: 6.4 م تقريبًا",
+"End wall: 8.75 m":"الجدار الطرفي: 8.75 م",
+"Lengths scaled from the drawing; to be verified on site.":"الأطوال مقاسة من المخطط، ويجب التحقق منها في الموقع.",
+"Strip-out Scope":"نطاق الإزالة",
+"Strip-out scope":"نطاق الإزالة",
+"All existing works outside the design area boundary fall within the strip-out scope, including:":"تدخل جميع الأعمال القائمة خارج حدود منطقة التصميم ضمن نطاق الإزالة، وتشمل:",
+"Offices and meeting room":"المكاتب وغرفة الاجتماعات",
+"Men’s and ladies’ prayer rooms":"مصلى الرجال ومصلى النساء",
+"Toilets":"دورات المياه",
+"Roof warehouse":"مستودع السطح",
+"Scope Summary":"ملخص النطاق",
+"Scope A: Design Works":"النطاق (أ): أعمال التصميم",
+"Limited to the area within the red dashed boundary, as permitted by the new licence.":"تقتصر على المنطقة الواقعة داخل الخط الأحمر المتقطع، وفق ما تسمح به الرخصة الجديدة.",
+"Reference: new licence":"المرجع: الرخصة الجديدة",
+"Scope B: Strip-out Works":"النطاق (ب): أعمال الإزالة",
+"All existing works outside the design area boundary are removed in preparation for the new layout.":"تُزال جميع الأعمال القائمة خارج حدود منطقة التصميم تمهيدًا للتوزيع الجديد.",
+"Prayer rooms and toilets":"المصليات ودورات المياه",
+"Reference: existing layout plan and Site Preparation BOQ":"المرجع: المخطط القائم وجدول كميات تجهيز الموقع",
+"Entrance Area":"منطقة المدخل",
+"View from the stair core: lift with decorative cladding, large-format porcelain flooring, gypsum ceiling with cove lighting and linear diffusers.":"منظر من بيت الدرج: مصعد بتكسية زخرفية، وأرضيات بورسلين كبيرة المقاس، وسقف جبسي بإضاءة مخفية ومخارج تكييف خطية.",
+"Sitting Area":"منطقة الجلوس",
+"Round timber-top tables, upholstered chairs, porcelain flooring and track lighting.":"طاولات دائرية بأسطح خشبية، وكراسي منجدة، وأرضيات بورسلين، وإضاءة على مسارات.",
+"Recommendation":"توصية",
+"Retain the existing gypsum board ceiling and floor finishes where feasible, subject to the client’s requirements.":"الإبقاء على السقف الجبسي وتشطيبات الأرضيات القائمة حيثما أمكن، وفق متطلبات العميل.",
+"Pantry":"ركن الضيافة",
+"Timber-veneer cabinets and marble-look worktop with sink.":"خزائن بقشرة خشب، وسطح عمل بمظهر الرخام مع حوض.",
+"Retained wall":"جدار يُبقى عليه",
+"The wall on the stair-core side marks the design area boundary ahead of the stair and is retained.":"الجدار من جهة بيت الدرج يمثل حد منطقة التصميم أمام الدرج، ويُبقى عليه.",
+"Offices Entrance":"مدخل المكاتب",
+"The automatic sliding glass door marks the boundary of the new design area, shown by the red dashed line. Everything beyond it falls within the strip-out scope.":"يمثل الباب الزجاجي المنزلق الآلي حد منطقة التصميم الجديدة الموضح بالخط الأحمر المتقطع، ويدخل كل ما بعده ضمن نطاق الإزالة.",
+"Roof Entrance":"مدخل السطح",
+"Automatic sliding glass door to the roof, prayer room door with Islamic pattern, and stainless steel and glass ramp handrail. The design area boundary will be relocated to the red dashed line shown.":"باب زجاجي منزلق آلي إلى السطح، وباب المصلى بنقش إسلامي، ودرابزين المنحدر من الستانلس ستيل والزجاج. سيُنقل حد منطقة التصميم إلى الخط الأحمر المتقطع الموضح.",
+"Roof Warehouse":"مستودع السطح",
+"Shinko sheeting on a steel frame, with steel shelving and stored items. To be removed in full as part of the strip-out, including dismantling of the steel shelving.":"ألواح شينكو على هيكل معدني، مع أرفف معدنية ومواد مخزنة. يُزال بالكامل ضمن أعمال الإزالة، بما في ذلك فك الأرفف المعدنية.",
+"Exclusion":"استثناء",
+"The submitted BOQ excludes removal of the office items stored in this warehouse.":"لا يشمل جدول الكميات المقدَّم إزالة المواد المكتبية المخزنة في هذا المستودع.",
+"View the door on plan":"عرض الباب على المخطط",
+"Offices entrance door, boxed in orange, on the design area boundary":"باب مدخل المكاتب، محدد بالبرتقالي، على حد منطقة التصميم",
+"Not shown on the as-built plan.":"غير موضح على المخطط حسب التنفيذ.",
+"Previous":"السابق",
+"Next":"التالي",
+"Offices (Strip-out)":"المكاتب (نطاق الإزالة)",
+"Stair Core to Sitting Area":"من بيت الدرج إلى منطقة الجلوس",
+"From the stair core into the existing sitting area, which forms the design area. The toilets shown fall within the strip-out scope; the vanity area is within the design area.":"من بيت الدرج إلى منطقة الجلوس القائمة، وهي منطقة التصميم. تدخل دورات المياه الظاهرة في الفيديو ضمن نطاق الإزالة، بينما تقع منطقة المغاسل ضمن منطقة التصميم.",
+"Existing Offices":"المكاتب القائمة",
+"Existing offices area beyond the sliding glass door. This area falls within the strip-out scope.":"منطقة المكاتب القائمة بعد الباب الزجاجي المنزلق، وتدخل ضمن نطاق الإزالة.",
+"Stair core":"بيت الدرج",
+"Roof entrance":"مدخل السطح",
+"Entrance and lift":"المدخل والمصعد",
+"Sitting area":"منطقة الجلوس",
+"Ceiling recesses":"تجاويف السقف",
+"Offices entrance":"مدخل المكاتب",
+"Ladies’ toilets":"دورة مياه النساء",
+"Men’s toilets":"دورة مياه الرجال",
+"Open-plan office":"المكتب المفتوح",
+"Private office":"مكتب خاص",
+"Meeting room":"غرفة الاجتماعات",
+"Glazed offices":"المكاتب الزجاجية",
+"Workstations":"محطات العمل",
+"Escape door":"باب الطوارئ",
+"Proposed":"المقترح",
+"Strip-out":"الإزالة",
+"Back to top":"العودة إلى الأعلى",
+"Sections":"الأقسام",
+"Walkthrough videos":"جولات الفيديو",
+"Scope plans":"مخططات النطاق",
+"Image viewer":"عارض الصور",
+"Zoom out":"تصغير",
+"Zoom in":"تكبير",
+"Fit to screen":"ملاءمة الشاشة",
+"Close":"إغلاق",
+"Maximus":"ماكسيموس",
+"As-built plan of the roof level showing offices, meeting room, prayer rooms, toilets, sitting area and roof deck":"مخطط دور السطح حسب التنفيذ، ويوضح المكاتب وغرفة الاجتماعات والمصليات ودورات المياه ومنطقة الجلوس والسطح",
+"As-built plan showing the area covered by the video":"مخطط يوضح المنطقة التي يغطيها الفيديو",
+"Plan with the design area shaded green inside the red dashed boundary":"مخطط يوضح منطقة التصميم مظللة بالأخضر داخل الخط الأحمر المتقطع",
+"Roof level plan with the proposed design area shaded green, enclosed and open":"مخطط دور السطح ومنطقة التصميم المقترحة مظللة بالأخضر",
+"Roof level plan with the new walls around the design area highlighted in red and orange":"مخطط دور السطح والجدران الجديدة حول منطقة التصميم بالأحمر والبرتقالي",
+"Plan with the strip-out scope hatched red outside the green design area":"مخطط يوضح نطاق الإزالة مهشّرًا بالأحمر خارج منطقة التصميم الخضراء",
+"Maximus Head Office, Roof Level: Existing Conditions & Scope Definition":"المقر الرئيسي لماكسيموس، دور السطح: الوضع القائم وتحديد نطاق الأعمال"};
+const ORG=new WeakMap(),ATT=['alt','aria-label'];
+const arOf=t=>AR[t]||t.replace(/^(\d+)\. (.+)$/,(m,n,x)=>AR[x]?`${n}. ${AR[x]}`:m).replace(/^(\d+) of (\d+)$/,'$1 من $2').replace(/^Photograph (\d+): (.+)$/,(m,n,x)=>`الصورة ${n}: ${AR[x]||x}`);
+function txt(n){if(n.parentNode?.closest?.('script,style,#lang'))return;let o=ORG.get(n);if(!o||n.data!=o.ar){o={en:n.data,ar:n.data.replace(/\S[^]*\S|\S/,arOf)};ORG.set(n,o)}const w=rtl()?o.ar:o.en;if(n.data!=w)n.data=w}
+function att(e){ATT.forEach(a=>{const v=e.getAttribute(a);if(v==null)return;const m=ORG.get(e)||{};ORG.set(e,m);if(!m[a]||v!=m[a].ar)m[a]={en:v,ar:arOf(v)};const w=rtl()?m[a].ar:m[a].en;if(v!=w)e.setAttribute(a,w)})}
+function tr(root){if(root.nodeType==3)return txt(root);if(root.nodeType!=1)return;const it=document.createTreeWalker(root,5);let n=root;do n.nodeType==3?txt(n):att(n);while(n=it.nextNode())}
+const TITLE=document.title,lb=$('#lang');
+function lang(l){const h=document.documentElement;h.lang=l;h.dir=l=='ar'?'rtl':'ltr';tr(document.body);document.title=l=='ar'?AR[TITLE]:TITLE;lb.textContent=l=='ar'?'English':'العربية';lb.lang=l=='ar'?'en':'ar';const u=new URL(location);l=='ar'?u.searchParams.set('lang','ar'):u.searchParams.delete('lang');history.replaceState(null,'',u)}
+new MutationObserver(ms=>{if(rtl())ms.forEach(m=>m.type=='attributes'?att(m.target):m.addedNodes.forEach(tr))}).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:ATT});
+lb.onclick=()=>lang(rtl()?'en':'ar');
+if(new URLSearchParams(location.search).get('lang')=='ar')lang('ar');
 </script></body></html>
