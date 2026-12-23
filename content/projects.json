@@ -35,14 +35,14 @@
       },
       "area": "",
       "role": {
-        "en": "Design coordination across the design team and submission to KAFD in line with its fit-out requirements",
-        "ar": "التنسيق بين أطراف فريق التصميم، وتسليم التصميم لإدارة كافد طبقًا لاشتراطاتها"
+        "en": "Design supervision: coordinating the design team and delivering the design to the KAFD authority in line with its fit-out requirements",
+        "ar": "الإشراف على التصميم: تنسيق فريق التصميم وتسليم التصميم لهيئة مركز الملك عبدالله المالي (كافد) طبقًا لاشتراطاتها"
       },
       "phases": [],
       "customPhases": [
         {
-          "en": "Design brief & team coordination",
-          "ar": "استلام المتطلبات وتنسيق فريق التصميم"
+          "en": "Design supervision & team coordination",
+          "ar": "الإشراف على التصميم وتنسيق الفريق"
         },
         {
           "en": "Concept & 3D review",
@@ -53,12 +53,12 @@
           "ar": "مطابقة اشتراطات كافد للتشطيب"
         },
         {
-          "en": "DD2 submission to KAFD",
-          "ar": "تسليم DD2 لإدارة كافد"
+          "en": "DD2 submission to the KAFD authority",
+          "ar": "تسليم DD2 لهيئة كافد"
         },
         {
-          "en": "Closing KAFD review comments",
-          "ar": "إغلاق ملاحظات مراجعة كافد"
+          "en": "Closing the KAFD authority's comments",
+          "ar": "إغلاق ملاحظات هيئة كافد"
         },
         {
           "en": "DD3 final drawings",
@@ -67,8 +67,8 @@
       ],
       "tools": [],
       "summary": {
-        "en": "Office design for Link Group on a triangular floor plate in the King Abdullah Financial District. The design reflects Link's identity through a balance of industrial openness and warm materiality: dark walnut finishes, neutral textures and the brand's purple create a calm, professional workplace that supports collaboration, focus and natural interaction. The plan brings together a CEO office, a meeting room, private offices, open workstations, phone booths, two sitting areas, a coffee bar and a circular seating island around a planter at the heart of the floor. My role was coordinating the design team and taking the package through KAFD's review: the DD2 submission, closing KAFD's comments, and issuing the final DD3 drawings.",
-        "ar": "تصميم مكتب لمجموعة لينك على دور بمسقط مثلث في مركز الملك عبدالله المالي (كافد). يعكس التصميم هوية لينك من خلال توازن بين الانفتاح الصناعي ودفء الخامات: تشطيبات خشب الجوز الغامق، وملامس محايدة، ولون الهوية البنفسجي، في بيئة عمل هادئة ومهنية تدعم التعاون والتركيز والتواصل. يجمع المسقط مكتب المدير التنفيذي، وقاعة اجتماعات، ومكاتب خاصة، ومحطات عمل مفتوحة، وكبائن هاتف، وجلستين، وكوفي بار، وجلسة دائرية حول نبتة في قلب الدور. دوري كان تنسيق فريق التصميم وتمرير التصميم في مراجعة كافد: تسليم DD2، وإغلاق ملاحظات كافد، وإصدار الرسومات النهائية DD3."
+        "en": "Office design for Link Group on a triangular floor plate in the King Abdullah Financial District. The design reflects Link's identity through a balance of industrial openness and warm materiality: dark walnut finishes, neutral textures and the brand's purple create a calm, professional workplace that supports collaboration, focus and natural interaction. The plan brings together a CEO office, a meeting room, private offices, open workstations, phone booths, two sitting areas, a coffee bar and a circular seating island around a planter at the heart of the floor. I supervised the design and delivered it to the KAFD authority (King Abdullah Financial District), coordinating the design team and taking the package through KAFD's review: the DD2 submission, closing KAFD's comments, and issuing the final DD3 drawings.",
+        "ar": "تصميم مكتب لمجموعة لينك على دور بمسقط مثلث في مركز الملك عبدالله المالي (كافد). يعكس التصميم هوية لينك من خلال توازن بين الانفتاح الصناعي ودفء الخامات: تشطيبات خشب الجوز الغامق، وملامس محايدة، ولون الهوية البنفسجي، في بيئة عمل هادئة ومهنية تدعم التعاون والتركيز والتواصل. يجمع المسقط مكتب المدير التنفيذي، وقاعة اجتماعات، ومكاتب خاصة، ومحطات عمل مفتوحة، وكبائن هاتف، وجلستين، وكوفي بار، وجلسة دائرية حول نبتة في قلب الدور. أشرفت على التصميم وسلّمته لهيئة مركز الملك عبدالله المالي (كافد)، من خلال تنسيق فريق التصميم وتمرير التصميم في مراجعة كافد: تسليم DD2، وإغلاق ملاحظات كافد، وإصدار الرسومات النهائية DD3."
       },
       "scope": [
         {
