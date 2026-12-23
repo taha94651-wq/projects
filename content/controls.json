@@ -197,6 +197,35 @@
     },
     {
       "kind": {
+        "en": "Material submittal",
+        "ar": "اعتماد عينات الخامات"
+      },
+      "title": {
+        "en": "Makhazen Al Enaya head office — joinery samples approval",
+        "ar": "المقر الرئيسي لمخازن العناية — اعتماد عينات الأعمال الخشبية"
+      },
+      "stat": {
+        "en": "Submittal INY-JNR-MS-001 · 2 floors · 20 boards · 43 materials · built with AI (Claude Code)",
+        "ar": "Submittal INY-JNR-MS-001 · دورين · 20 لوحة · 43 خامة · اتعملت بالذكاء الاصطناعي (Claude Code)"
+      },
+      "desc": {
+        "en": "A joinery material submittal for the staff and management floors: every material in the design is numbered and linked to its sample card (sample photo and code, catalogue and supplier), with the approval status per item and a sign-off block. The approved sample is stamped and kept on site and at the factory, and manufacturing follows it.",
+        "ar": "ملف اعتماد خامات الأعمال الخشبية لدور الموظفين ودور الإدارة: كل خامة في التصميم ليها رقم مربوط ببطاقة عينتها (صورة العينة وكودها، والكتالوج والمورد)، مع حالة الاعتماد لكل بند وجدول توقيعات. العينة المعتمدة بتتختم وتتحفظ نسخة في الموقع ونسخة في المصنع، والتصنيع بيمشي عليها."
+      },
+      "project": "",
+      "poster": "assets/images/controls/inaya-joinery-samples.jpg",
+      "files": [
+        {
+          "label": {
+            "en": "Open the page",
+            "ar": "افتح الصفحة"
+          },
+          "src": "inaya-samples/"
+        }
+      ]
+    },
+    {
+      "kind": {
         "en": "Bill of quantities",
         "ar": "جداول الكميات"
       },
