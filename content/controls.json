@@ -154,6 +154,49 @@
     },
     {
       "kind": {
+        "en": "Site survey & scope definition",
+        "ar": "رفع الموقع وتحديد النطاق"
+      },
+      "title": {
+        "en": "Maximus head office — roof level: existing conditions & scope",
+        "ar": "المقر الرئيسي لماكسيموس — الدور العلوي: رفع الوضع القائم وتحديد النطاق"
+      },
+      "stat": {
+        "en": "Rev A · design area vs. strip-out · photos, videos, BOQ & PDF · built with AI (Claude Code)",
+        "ar": "Rev A · منطقة التصميم مقابل الإزالة · صور وفيديوهات وجدول كميات و PDF · اتعملت بالذكاء الاصطناعي (Claude Code)"
+      },
+      "desc": {
+        "en": "A client-facing scope page built with AI: the as-built roof plan with photo pins and walkthrough videos, the design area allowed under the new licence (approx. 120 m² internal + 1,100 m² external), new walls with lengths, and the strip-out scope for everything else, with the site-preparation BOQ and the presentation PDF to download. Bilingual (Arabic/English).",
+        "ar": "صفحة نطاق أعمال للعميل اتعملت بالذكاء الاصطناعي: مخطط الوضع القائم للدور العلوي بنقاط على الصور وفيديوهات جولة في الموقع، ومنطقة التصميم المسموحة بالرخصة الجديدة (حوالي 120 م² داخلي + 1,100 م² خارجي)، والجدران الجديدة بأطوالها، ونطاق الإزالة لباقي الدور، مع تحميل جدول كميات تجهيز الموقع وملف العرض PDF. باللغتين عربي وإنجليزي."
+      },
+      "project": "",
+      "poster": "assets/images/controls/maximus-roof-scope.jpg",
+      "files": [
+        {
+          "label": {
+            "en": "Open the page",
+            "ar": "افتح الصفحة"
+          },
+          "src": "maximus-roof/"
+        },
+        {
+          "label": {
+            "en": "BOQ — site preparation",
+            "ar": "جدول كميات تجهيز الموقع"
+          },
+          "src": "maximus-roof/assets/BOQ_Site_Preparation.xlsx"
+        },
+        {
+          "label": {
+            "en": "Scope presentation",
+            "ar": "عرض النطاق"
+          },
+          "src": "maximus-roof/assets/Maximus_Roof_Level_Scope_Presentation.pdf"
+        }
+      ]
+    },
+    {
+      "kind": {
         "en": "Bill of quantities",
         "ar": "جداول الكميات"
       },
