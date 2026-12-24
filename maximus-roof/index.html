@@ -111,7 +111,7 @@ ul{padding-inline-start:20px}li::marker{color:var(--brand)}
 [hidden]{display:none!important}
 .area{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
 .area div{background:#fff;padding:12px 14px;border:1px solid var(--line)}
-.area dt{font-size:14px}.area dd{font:700 24px/1.2 var(--h);color:var(--ink)}
+.area .full{grid-column:1/-1}.area dt{font-size:14px}.area dd{font:700 24px/1.2 var(--h);color:var(--ink)}
 .small{font-size:14px;color:var(--muted)}
 .sum{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,64px)}
 .sum>div{border-top:6px solid var(--green);padding-top:20px}.sum>div+div{border-color:var(--red)}
@@ -140,7 +140,7 @@ html[lang=ar]{--h:Cairo,Arial,sans-serif}html[lang=ar] body{font-family:Cairo,Ar
 <p class="loc">Maximus Head Office, Roof Level<span><a class="map-link" href="https://maps.app.goo.gl/zuzyYSP4ZmReVhPaA" target="_blank" rel="noopener">King Abdulaziz Road, Ar Rabi, Riyadh 13316</a></span></p>
 <h1>Existing Conditions &amp; Scope Definition</h1>
 <p class="sub">Design area under the new licence and strip-out scope for the remaining areas</p>
-<div class="dl"><a class="btn boq" href="assets/BOQ_Site_Preparation.xlsx?v=20261222b" download="BOQ_Site_Preparation_2026-12-22.xlsx">Download BOQ (Site Preparation)</a><a class="btn alt" href="assets/Maximus_Roof_Level_Scope_Presentation.pdf?v=20261224c" download="Maximus_Roof_Level_Scope_Presentation_2026-12-24.pdf">Download Presentation (PDF)</a></div>
+<div class="dl"><a class="btn boq" href="assets/BOQ_Site_Preparation.xlsx?v=20261222b" download="BOQ_Site_Preparation_2026-12-22.xlsx">Download BOQ (Site Preparation)</a><a class="btn alt" href="assets/Maximus_Roof_Level_Scope_Presentation.pdf?v=20261224d" download="Maximus_Roof_Level_Scope_Presentation_2026-12-24.pdf">Download Presentation (PDF)</a></div>
 <dl class="meta"><div><dt>Document</dt><dd>Scope Presentation</dd></div><div><dt>Revision</dt><dd>Rev A</dd></div><div><dt>Date</dt><dd>22 December 2026</dd></div><div><dt>Status</dt><dd>For client review</dd></div></dl>
 </div></div>
 
@@ -186,15 +186,15 @@ html[lang=ar]{--h:Cairo,Arial,sans-serif}html[lang=ar] body{font-family:Cairo,Ar
 <button class="z" data-v="plan-design"><img src="assets/plan-design.png" width="2000" height="1627" alt="Plan with the design area shaded green inside the red dashed boundary"><span>Enlarge plan</span></button></div>
 <div class="plan" role="tabpanel" id="p-proposed"><div><h3>Proposed Design Area</h3>
 <p>Delivered enclosed and open, to be planned and fitted out to the client’s requirements.</p>
-<dl class="area"><div><dt>Internal area</dt><dd>approx. 120 m²</dd></div><div><dt>External area</dt><dd>approx. 1,100 m²</dd></div></dl>
+<dl class="area"><div><dt>Internal area</dt><dd>approx. 120 m²</dd></div><div><dt>External area</dt><dd>approx. 1,100 m²</dd></div><div class="full"><dt>Internal height (as existing)</dt><dd>2.60 m</dd></div></dl>
 <div class="note"><b>Roof access</b>Access to the roof will be determined at design stage, per the design proposals and the client’s requirements.</div>
-<div class="lg"><div><i class="g"></i>Design area</div><div><i class="e"></i>Electrical room (existing, to remain)</div><div><i class="hh">H</i>Existing internal height</div></div></div>
+<div class="lg"><div><i class="g"></i>Design area</div><div><i class="e"></i>Electrical room (existing, to remain)</div><div><i class="hh">H</i>Internal height (as existing)</div></div></div>
 <button class="z" data-v="plan-proposed"><img src="assets/plan-proposed.png" width="2710" height="2140" alt="Roof level plan with the proposed design area shaded green, enclosed and open"><span>Enlarge plan</span></button></div>
 <div class="plan" role="tabpanel" id="p-walls"><div><h3>New Walls</h3>
 <p>New blockwork (or partition) walls, highlighted, enclose the design area and separate it from the rest of the roof level.</p>
 <ul><li>Long side, stair core to lift: approx. 7.5 m</li><li>Long side, lift to end wall: approx. 6.4 m</li><li>End wall: 8.75 m</li></ul>
 <p class="small">Lengths scaled from the drawing; to be verified on site.</p>
-<div class="lg"><div><i class="n"></i>New walls</div><div><i class="e"></i>Electrical room (existing, to remain)</div><div><i class="hh">H</i>Existing internal height</div></div></div>
+<div class="lg"><div><i class="n"></i>New walls</div><div><i class="e"></i>Electrical room (existing, to remain)</div><div><i class="hh">H</i>Internal height (as existing)</div></div></div>
 <button class="z" data-v="plan-newwalls"><img src="assets/plan-newwalls.png" width="2710" height="2140" alt="Roof level plan with the new walls around the design area highlighted in red and orange"><span>Enlarge plan</span></button></div>
 <div class="plan" role="tabpanel" id="p-strip"><div><h3>Strip-out Scope</h3>
 <p>All existing works outside the design area boundary, except the electrical room, fall within the strip-out scope, including:</p>
@@ -215,7 +215,7 @@ html[lang=ar]{--h:Cairo,Arial,sans-serif}html[lang=ar] body{font-family:Cairo,Ar
 <div><h3>Scope B: Strip-out Works</h3><p>All existing works outside the design area boundary, except the electrical room, are removed in preparation for the new layout.</p><ul><li>Offices and meeting room</li><li>Prayer rooms and toilets</li><li>Roof warehouse</li></ul><p class="small">Reference: existing layout plan and Site Preparation BOQ</p></div></div>
 </div></section>
 </main>
-<footer><div class="w"><img src="assets/logo.png" alt="Maximus" width="489" height="196"><p>Maximus Head Office, Roof Level<br>Existing Conditions &amp; Scope Definition, Rev A<br><a class="map-link" href="https://maps.app.goo.gl/zuzyYSP4ZmReVhPaA" target="_blank" rel="noopener">King Abdulaziz Road, Ar Rabi, Riyadh 13316</a></p><div class="dl"><a class="btn boq" href="assets/BOQ_Site_Preparation.xlsx?v=20261222b" download="BOQ_Site_Preparation_2026-12-22.xlsx">Download BOQ (Site Preparation)</a><a class="btn alt" href="assets/Maximus_Roof_Level_Scope_Presentation.pdf?v=20261224c" download="Maximus_Roof_Level_Scope_Presentation_2026-12-24.pdf">Download Presentation (PDF)</a></div></div></footer>
+<footer><div class="w"><img src="assets/logo.png" alt="Maximus" width="489" height="196"><p>Maximus Head Office, Roof Level<br>Existing Conditions &amp; Scope Definition, Rev A<br><a class="map-link" href="https://maps.app.goo.gl/zuzyYSP4ZmReVhPaA" target="_blank" rel="noopener">King Abdulaziz Road, Ar Rabi, Riyadh 13316</a></p><div class="dl"><a class="btn boq" href="assets/BOQ_Site_Preparation.xlsx?v=20261222b" download="BOQ_Site_Preparation_2026-12-22.xlsx">Download BOQ (Site Preparation)</a><a class="btn alt" href="assets/Maximus_Roof_Level_Scope_Presentation.pdf?v=20261224d" download="Maximus_Roof_Level_Scope_Presentation_2026-12-24.pdf">Download Presentation (PDF)</a></div></div></footer>
 
 <dialog id="dlg" aria-label="Image viewer"><div class="bar"><p id="cap"></p><button class="nv" data-a="prev" aria-label="Previous">‹</button><button class="nv" data-a="next" aria-label="Next">›</button><button data-a="out" aria-label="Zoom out">−</button><button data-a="in" aria-label="Zoom in">+</button><button data-a="fit" aria-label="Fit to screen">⤢</button><button data-a="close" aria-label="Close">×</button></div><div class="stage"><img id="big" alt="" draggable="false"></div></dialog>
 <script>
@@ -294,6 +294,7 @@ $$('section.s,#tour').forEach(s=>io.observe(s));
 /* Arabic: keyed by the exact English text. English is the default; ?lang=ar opens the page in Arabic. */
 const AR={
 "H":"H",
+"Internal height (as existing)":"الارتفاع الداخلي (كما هو قائم)",
 "Existing internal height":"الارتفاع الداخلي القائم",
 "Existing Heights":"الارتفاعات القائمة",
 "Concrete floor to existing ceiling structure":"من الأرضية الخرسانية إلى هيكل السقف القائم",
